@@ -146,11 +146,11 @@ I'm a software developer passionate about designing and building applications wi
 ### 📕 Latest interesting Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
-- [Your last chance ever to buy one of the best DSLRs? The Nikon D850 is $600 off this Black Friday](https://www.space.com/stargazing/skywatching-kit/your-last-chance-ever-to-buy-one-of-the-best-dslrs-the-nikon-d850-is-600-dollars-off-this-black-friday)
-- [12 grains of dust found high in Earth&#39;s atmosphere reveal secrets of water at the edge of the solar system](https://www.space.com/astronomy/solar-system/12-grains-of-dust-found-high-in-earths-atmosphere-reveal-secrets-of-water-at-the-edge-of-the-solar-system)
-- [Love Star Wars, Andy Weir or Ryan Gosling? These Lego Star Wars and Project Hail Mary sets are my favorites](https://www.space.com/entertainment/space-toys-lego/love-star-wars-andy-weir-or-ryan-gosling-these-lego-star-wars-and-project-hail-mary-sets-are-my-favorites)
-- [The lowest price ever on the Canon EOS R6 II tops some of the best Black Friday camera deals we&#39;ve seen today](https://www.space.com/stargazing/astrophotography/the-lowest-price-ever-on-the-canon-eos-r6-ii-tops-some-of-the-best-black-friday-camera-deals-weve-seen-today)
-- [Dropping missiles from orbit? 2 European companies sign agreement to study the idea](https://www.space.com/technology/dropping-missiles-from-orbit-2-european-companies-sign-agreement-to-study-the-idea)
+- [Every sci-fi Blu-ray Black Friday deal at Amazon that I want](https://www.space.com/entertainment/space-movies-shows/every-sci-fi-blu-ray-on-offer-at-amazon-for-black-friday)
+- [Tired of spending all your money on Black Friday deals? Our free giveaway gives you the chance to win a Dwarf Mini smart telescope](https://www.space.com/stargazing/skywatching-kit/skip-black-friday-shopping-win-a-dwarf-mini-telescope)
+- [A serious drone shortage is brewing. These are the six Black Friday drone deals you&#39;ll want to grab now](https://www.space.com/technology/drones/a-serious-drone-shortage-is-brewing-these-are-the-six-black-friday-drone-deals-youll-want-to-grab-now)
+- [How moon dust and recycled cardboard could help NASA build its lunar base](https://www.space.com/astronomy/moon/how-moon-dust-and-recycled-cardboard-could-help-nasa-build-its-lunar-base)
+- [Looking for your first drone? This DJI Mini 3 bundle has everything you need for $420 this Thanksgiving weekend](https://www.space.com/stargazing/skywatching-kit/looking-for-your-first-drone-this-dji-mini-3-bundle-has-everything-you-need-for-420-dollars-this-black-friday-weekend)
 <!-- BLOG-POST-LIST:END -->
 
 ---
