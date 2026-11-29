@@ -146,11 +146,11 @@ I'm a software developer passionate about designing and building applications wi
 ### 📕 Latest interesting Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
-- [Every sci-fi Blu-ray Black Friday deal at Amazon that I want](https://www.space.com/entertainment/space-movies-shows/every-sci-fi-blu-ray-on-offer-at-amazon-for-black-friday)
-- [Tired of spending all your money on Black Friday deals? Our free giveaway gives you the chance to win a Dwarf Mini smart telescope](https://www.space.com/stargazing/skywatching-kit/skip-black-friday-shopping-win-a-dwarf-mini-telescope)
-- [A serious drone shortage is brewing. These are the six Black Friday drone deals you&#39;ll want to grab now](https://www.space.com/technology/drones/a-serious-drone-shortage-is-brewing-these-are-the-six-black-friday-drone-deals-youll-want-to-grab-now)
-- [How moon dust and recycled cardboard could help NASA build its lunar base](https://www.space.com/astronomy/moon/how-moon-dust-and-recycled-cardboard-could-help-nasa-build-its-lunar-base)
-- [Looking for your first drone? This DJI Mini 3 bundle has everything you need for $420 this Thanksgiving weekend](https://www.space.com/stargazing/skywatching-kit/looking-for-your-first-drone-this-dji-mini-3-bundle-has-everything-you-need-for-420-dollars-this-black-friday-weekend)
+- [This Disney+ deal is your chance to catch up on the MCU&#39;s wildest movies and shows ahead of Avengers: Doomsday](https://www.space.com/entertainment/space-movies-shows/this-disney-deal-is-your-chance-to-catch-up-on-the-mcus-wildest-movies-and-shows-ahead-of-avengers-doomsday)
+- [Streaming price hikes are out of control. Watch more for less for longer with these five Black Friday streaming deals](https://www.space.com/entertainment/space-movies-shows/streaming-price-hikes-are-out-of-control-watch-more-for-less-for-longer-with-these-five-black-friday-streaming-deals)
+- [On this day in space! Nov. 29, 1969: Australia launches its 1st spacecraft, the Weapons Research Establishment Satellite, on a Redstone rocket](https://www.space.com/space-exploration/on-this-day-in-space-november-29-2026)
+- [Stuck for a present for a space fan? This novelty Astronaut Galaxy Star Projector is the answer to your problems](https://www.space.com/entertainment/space-toys-lego/stuck-for-a-present-for-a-space-fan-this-novelty-astronaut-galaxy-star-projector-is-the-answer-to-your-problems)
+- [Jupiter and the moon will look spectacular together before dawn Nov. 30](https://www.space.com/stargazing/jupiter-and-the-moon-will-look-spectacular-together-before-dawn-nov-30)
 <!-- BLOG-POST-LIST:END -->
 
 ---
