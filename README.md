@@ -146,11 +146,11 @@ I'm a software developer passionate about designing and building applications wi
 ### 📕 Latest interesting Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [Pakistani astronaut returns to Earth after historic stay aboard China&#39;s Tiangong space station &lpar;video&rpar;](https://www.space.com/space-exploration/human-spaceflight/pakistan-astronaut-returns-earth-from-tiangong-space-station-china-shenzhou-23-mission)
+- [Looking to explore our solar system for less? Save $39 on our best budget telescope for planet-spotting](https://www.space.com/stargazing/skywatching-kit/looking-to-explore-our-solar-system-for-less-save-39-dollars-on-our-best-budget-telescope-for-planet-spotting)
+- [The best telescopes we&#39;ve ever tested on last-minute Cyber Monday deals](https://www.space.com/entertainment/space-movies-shows/the-best-telescopes-weve-ever-tested-on-last-minute-cyber-monday-deals)
 - [This Disney+ deal is your chance to catch up on the MCU&#39;s wildest movies and shows ahead of Avengers: Doomsday](https://www.space.com/entertainment/space-movies-shows/this-disney-deal-is-your-chance-to-catch-up-on-the-mcus-wildest-movies-and-shows-ahead-of-avengers-doomsday)
 - [Streaming price hikes are out of control. Watch more for less for longer with these five Black Friday streaming deals](https://www.space.com/entertainment/space-movies-shows/streaming-price-hikes-are-out-of-control-watch-more-for-less-for-longer-with-these-five-black-friday-streaming-deals)
-- [On this day in space! Nov. 29, 1969: Australia launches its 1st spacecraft, the Weapons Research Establishment Satellite, on a Redstone rocket](https://www.space.com/space-exploration/on-this-day-in-space-november-29-2026)
-- [Stuck for a present for a space fan? This novelty Astronaut Galaxy Star Projector is the answer to your problems](https://www.space.com/entertainment/space-toys-lego/stuck-for-a-present-for-a-space-fan-this-novelty-astronaut-galaxy-star-projector-is-the-answer-to-your-problems)
-- [Jupiter and the moon will look spectacular together before dawn Nov. 30](https://www.space.com/stargazing/jupiter-and-the-moon-will-look-spectacular-together-before-dawn-nov-30)
 <!-- BLOG-POST-LIST:END -->
 
 ---
