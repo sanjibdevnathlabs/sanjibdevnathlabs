@@ -146,11 +146,11 @@ I'm a software developer passionate about designing and building applications wi
 ### 📕 Latest interesting Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
-- [Pakistani astronaut returns to Earth after historic stay aboard China&#39;s Tiangong space station &lpar;video&rpar;](https://www.space.com/space-exploration/human-spaceflight/pakistan-astronaut-returns-earth-from-tiangong-space-station-china-shenzhou-23-mission)
-- [Looking to explore our solar system for less? Save $39 on our best budget telescope for planet-spotting](https://www.space.com/stargazing/skywatching-kit/looking-to-explore-our-solar-system-for-less-save-39-dollars-on-our-best-budget-telescope-for-planet-spotting)
-- [The best telescopes we&#39;ve ever tested on last-minute Cyber Monday deals](https://www.space.com/entertainment/space-movies-shows/the-best-telescopes-weve-ever-tested-on-last-minute-cyber-monday-deals)
-- [This Disney+ deal is your chance to catch up on the MCU&#39;s wildest movies and shows ahead of Avengers: Doomsday](https://www.space.com/entertainment/space-movies-shows/this-disney-deal-is-your-chance-to-catch-up-on-the-mcus-wildest-movies-and-shows-ahead-of-avengers-doomsday)
-- [Streaming price hikes are out of control. Watch more for less for longer with these five Black Friday streaming deals](https://www.space.com/entertainment/space-movies-shows/streaming-price-hikes-are-out-of-control-watch-more-for-less-for-longer-with-these-five-black-friday-streaming-deals)
+- [Private Cygnus XL spacecraft delivering 11,000 pounds of cargo to the ISS early on Dec. 1: Watch it live](https://www.space.com/space-exploration/launches-spacecraft/northrop-grumman-cyngus-xl-25-arrive-iss)
+- [The Phantom Galaxy doubled its size in record time and, astronomers may finally know why](https://www.space.com/astronomy/galaxies/the-phantom-galaxy-doubled-its-size-in-record-time-and-astronomers-may-finally-know-why)
+- [Beginner binoculars are great for exploring the night sky for less — only hours left on these Cyber Monday deals](https://www.space.com/stargazing/skywatching-kit/beginner-binoculars-are-great-for-exploring-the-night-sky-for-less-only-hours-left-on-these-cyber-monday-deals)
+- [&quot;Canon&#39;s finest ever technical achievement&quot; is a huge $899 off this Cyber Monday](https://www.space.com/stargazing/skywatching-kit/canons-finest-ever-technical-achievement-is-a-huge-usd899-off-this-cyber-monday)
+- [Could there be life on icy moons in our solar system like Europa?](https://www.space.com/space-exploration/search-for-life/could-there-be-life-on-icy-moons-in-our-solar-system-like-europa)
 <!-- BLOG-POST-LIST:END -->
 
 ---
