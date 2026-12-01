@@ -134,11 +134,11 @@ I'm a software developer passionate about designing and building applications wi
 ### 📺 Latest Interesting YouTube Videos
 
 <!-- YOUTUBE:START -->
+- [The biggest launch in gaming history has one major flaw...](https://www.youtube.com/watch?v=Me_NU5PI8Vk)
+- [Lecture 15 on Topic 10: Metallic Glass](https://www.youtube.com/watch?v=FLadXppbuE0)
+- [Switching to DevOps After 8 Years in Medical Devices](https://www.youtube.com/shorts/L6ZfR6PgeGk)
 - [you need to try Nod RIGHT NOW!! &lpar;n8n&#39;s open-source AI agent&rpar;](https://www.youtube.com/watch?v=_rUMZwo_bY0)
 - [The wild world of tech in 2027...](https://www.youtube.com/watch?v=sPGzM3ktJVE)
-- [My 5-Step AI Setup &lpar;Steal This&rpar;](https://www.youtube.com/shorts/oeDmO6Z-yns)
-- [you need to self-host Github RIGHT NOW!!](https://www.youtube.com/watch?v=jHnQycWHW-s)
-- [No Routers. No Cables. Still Networking.](https://www.youtube.com/shorts/E4787_kbfZw)
 <!-- YOUTUBE:END -->
 
 ---
