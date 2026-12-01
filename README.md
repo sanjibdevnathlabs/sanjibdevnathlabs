@@ -134,11 +134,11 @@ I'm a software developer passionate about designing and building applications wi
 ### 📺 Latest Interesting YouTube Videos
 
 <!-- YOUTUBE:START -->
+- [Is Bank Encryption Broken? - Computerphile](https://www.youtube.com/watch?v=1rQEGKjcVEM)
+- [Someone Broke In Overnight. Let’s Find Out Who — DAY 1 TryHackMe 2026](https://www.youtube.com/watch?v=QabsECDD8ZM)
+- [Skylight Calendar? I Built My Own &lpar;and It&#39;s Better&rpar;](https://www.youtube.com/watch?v=qiE3QlP8YDc)
 - [The biggest launch in gaming history has one major flaw...](https://www.youtube.com/watch?v=Me_NU5PI8Vk)
 - [Lecture 15 on Topic 10: Metallic Glass](https://www.youtube.com/watch?v=FLadXppbuE0)
-- [Switching to DevOps After 8 Years in Medical Devices](https://www.youtube.com/shorts/L6ZfR6PgeGk)
-- [you need to try Nod RIGHT NOW!! &lpar;n8n&#39;s open-source AI agent&rpar;](https://www.youtube.com/watch?v=_rUMZwo_bY0)
-- [The wild world of tech in 2027...](https://www.youtube.com/watch?v=sPGzM3ktJVE)
 <!-- YOUTUBE:END -->
 
 ---
