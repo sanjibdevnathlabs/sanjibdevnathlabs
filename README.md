@@ -146,11 +146,11 @@ I'm a software developer passionate about designing and building applications wi
 ### 📕 Latest interesting Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
-- [Private Cygnus XL spacecraft delivering 11,000 pounds of cargo to the ISS early on Dec. 1: Watch it live](https://www.space.com/space-exploration/launches-spacecraft/northrop-grumman-cyngus-xl-25-arrive-iss)
+- [A vision of the future: SpaceX goes a full month without a Falcon 9 Starlink launch](https://www.space.com/space-exploration/launches-spacecraft/a-vision-of-the-future-spacex-goes-a-full-month-without-a-falcon-9-starlink-launch)
+- [Private Cygnus XL spacecraft delivers 11,000 pounds of cargo to the International Space Station](https://www.space.com/space-exploration/launches-spacecraft/northrop-grumman-cyngus-xl-25-arrive-iss)
 - [The Phantom Galaxy doubled its size in record time and, astronomers may finally know why](https://www.space.com/astronomy/galaxies/the-phantom-galaxy-doubled-its-size-in-record-time-and-astronomers-may-finally-know-why)
 - [Beginner binoculars are great for exploring the night sky for less — only hours left on these Cyber Monday deals](https://www.space.com/stargazing/skywatching-kit/beginner-binoculars-are-great-for-exploring-the-night-sky-for-less-only-hours-left-on-these-cyber-monday-deals)
 - [&quot;Canon&#39;s finest ever technical achievement&quot; is a huge $899 off this Cyber Monday](https://www.space.com/stargazing/skywatching-kit/canons-finest-ever-technical-achievement-is-a-huge-usd899-off-this-cyber-monday)
-- [Could there be life on icy moons in our solar system like Europa?](https://www.space.com/space-exploration/search-for-life/could-there-be-life-on-icy-moons-in-our-solar-system-like-europa)
 <!-- BLOG-POST-LIST:END -->
 
 ---
