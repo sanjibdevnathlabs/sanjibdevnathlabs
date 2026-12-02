@@ -146,11 +146,11 @@ I'm a software developer passionate about designing and building applications wi
 ### 📕 Latest interesting Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
-- [A vision of the future: SpaceX goes a full month without a Falcon 9 Starlink launch](https://www.space.com/space-exploration/launches-spacecraft/a-vision-of-the-future-spacex-goes-a-full-month-without-a-falcon-9-starlink-launch)
-- [Private Cygnus XL spacecraft delivers 11,000 pounds of cargo to the International Space Station](https://www.space.com/space-exploration/launches-spacecraft/northrop-grumman-cyngus-xl-25-arrive-iss)
-- [The Phantom Galaxy doubled its size in record time and, astronomers may finally know why](https://www.space.com/astronomy/galaxies/the-phantom-galaxy-doubled-its-size-in-record-time-and-astronomers-may-finally-know-why)
-- [Beginner binoculars are great for exploring the night sky for less — only hours left on these Cyber Monday deals](https://www.space.com/stargazing/skywatching-kit/beginner-binoculars-are-great-for-exploring-the-night-sky-for-less-only-hours-left-on-these-cyber-monday-deals)
-- [&quot;Canon&#39;s finest ever technical achievement&quot; is a huge $899 off this Cyber Monday](https://www.space.com/stargazing/skywatching-kit/canons-finest-ever-technical-achievement-is-a-huge-usd899-off-this-cyber-monday)
+- [China just tested a mysterious satellite-smashing weapon in Earth orbit: report](https://www.space.com/space-exploration/satellites/china-just-tested-a-mysterious-satellite-smashing-weapon-in-earth-orbit-report)
+- [Watch live: Europe unveils Gaia space telescope&#39;s largest &#39;goldmine of cosmic data&#39; today](https://www.space.com/astronomy/watch-live-europe-unveils-gaia-space-telescopes-largest-goldmine-of-cosmic-data-today)
+- [Robert Pattinson is the new James Bond, and we think it&#39;s high time that 007 went back to space with a &#39;Moonraker&#39; reboot](https://www.space.com/entertainment/space-movies-shows/robert-pattinson-is-the-new-james-bond-and-we-think-its-high-time-that-007-went-back-to-space-with-a-moonraker-reboot)
+- [The heart of Starmind: NVIDIA announces new computing platform for SpaceX AI satellites](https://www.space.com/space-exploration/satellites/the-heart-of-starmind-nvidia-announces-new-computing-platform-for-spacex-ai-satellites)
+- [Meet Spectrum Super Heavy: Isar Aerospace announces powerful new reusable rocket](https://www.space.com/space-exploration/launches-spacecraft/meet-spectrum-super-heavy-isar-aerospace-announces-powerful-new-reusable-rocket)
 <!-- BLOG-POST-LIST:END -->
 
 ---
