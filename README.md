@@ -134,11 +134,11 @@ I'm a software developer passionate about designing and building applications wi
 ### 📺 Latest Interesting YouTube Videos
 
 <!-- YOUTUBE:START -->
-- [Is Bank Encryption Broken? - Computerphile](https://www.youtube.com/watch?v=1rQEGKjcVEM)
+- [Kick a Hacker Off Your Network &lpar;Cisco ACL in 30 Seconds&rpar;](https://www.youtube.com/shorts/t_d8upMZmWE)
+- [Bank Encryption is Not Broken! - Computerphile](https://www.youtube.com/watch?v=1rQEGKjcVEM)
 - [Someone Broke In Overnight. Let’s Find Out Who — DAY 1 TryHackMe 2026](https://www.youtube.com/watch?v=QabsECDD8ZM)
 - [Skylight Calendar? I Built My Own &lpar;and It&#39;s Better&rpar;](https://www.youtube.com/watch?v=qiE3QlP8YDc)
 - [The biggest launch in gaming history has one major flaw...](https://www.youtube.com/watch?v=Me_NU5PI8Vk)
-- [Lecture 15 on Topic 10: Metallic Glass](https://www.youtube.com/watch?v=FLadXppbuE0)
 <!-- YOUTUBE:END -->
 
 ---
