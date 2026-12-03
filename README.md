@@ -134,11 +134,11 @@ I'm a software developer passionate about designing and building applications wi
 ### 📺 Latest Interesting YouTube Videos
 
 <!-- YOUTUBE:START -->
+- [This is Why Your Bank Security is Just Fine &lpar;for now!&rpar; - Computerphile](https://www.youtube.com/shorts/yqXJsX9E5tk)
+- [Can We Trust an AI Proof of the Riemann Hypothesis? - Computerphile](https://www.youtube.com/watch?v=2xupbb_ULxg)
+- [Did AI just crack the 49 year old math that secures the internet?](https://www.youtube.com/watch?v=_uakNjlJ718)
+- [n8n Just Made an AI Agent &lpar;and It&#39;s Open Source&rpar;](https://www.youtube.com/shorts/s4Fh_ETx6wE)
 - [Kick a Hacker Off Your Network &lpar;Cisco ACL in 30 Seconds&rpar;](https://www.youtube.com/shorts/t_d8upMZmWE)
-- [Bank Encryption is Not Broken! - Computerphile](https://www.youtube.com/watch?v=1rQEGKjcVEM)
-- [Someone Broke In Overnight. Let’s Find Out Who — DAY 1 TryHackMe 2026](https://www.youtube.com/watch?v=QabsECDD8ZM)
-- [Skylight Calendar? I Built My Own &lpar;and It&#39;s Better&rpar;](https://www.youtube.com/watch?v=qiE3QlP8YDc)
-- [The biggest launch in gaming history has one major flaw...](https://www.youtube.com/watch?v=Me_NU5PI8Vk)
 <!-- YOUTUBE:END -->
 
 ---
