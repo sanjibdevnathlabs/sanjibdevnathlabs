@@ -146,11 +146,11 @@ I'm a software developer passionate about designing and building applications wi
 ### 📕 Latest interesting Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
-- [China just tested a mysterious satellite-smashing weapon in Earth orbit: report](https://www.space.com/space-exploration/satellites/china-just-tested-a-mysterious-satellite-smashing-weapon-in-earth-orbit-report)
-- [Watch live: Europe unveils Gaia space telescope&#39;s largest &#39;goldmine of cosmic data&#39; today](https://www.space.com/astronomy/watch-live-europe-unveils-gaia-space-telescopes-largest-goldmine-of-cosmic-data-today)
-- [Robert Pattinson is the new James Bond, and we think it&#39;s high time that 007 went back to space with a &#39;Moonraker&#39; reboot](https://www.space.com/entertainment/space-movies-shows/robert-pattinson-is-the-new-james-bond-and-we-think-its-high-time-that-007-went-back-to-space-with-a-moonraker-reboot)
-- [The heart of Starmind: NVIDIA announces new computing platform for SpaceX AI satellites](https://www.space.com/space-exploration/satellites/the-heart-of-starmind-nvidia-announces-new-computing-platform-for-spacex-ai-satellites)
-- [Meet Spectrum Super Heavy: Isar Aerospace announces powerful new reusable rocket](https://www.space.com/space-exploration/launches-spacecraft/meet-spectrum-super-heavy-isar-aerospace-announces-powerful-new-reusable-rocket)
+- [Robotic arm snags cargo spacecraft high above Earth | Space photo of the day for Dec. 3, 2026](https://www.space.com/space-exploration/international-space-station/robotic-arm-snags-cargo-spacecraft-high-above-earth-space-photo-of-the-day-for-dec-3-2026)
+- [Russia tells the UN it will no longer report its military satellites, violating a 50-year agreement](https://www.space.com/space-exploration/satellites/russia-stops-reporting-its-military-satellites-violating-a-50-year-international-agreement)
+- [NASA&#39;s Europa Clipper slingshots around Earth today on its way to the Jupiter system](https://www.space.com/space-exploration/launches-spacecraft/nasas-europa-clipper-slingshots-around-earth-today-on-its-way-to-the-jupiter-system)
+- [Apple TV&#39;s &#39;Fraggle Rock: A Holiday Gift&#39; has the Fraggles exploring NASA&#39;s Kennedy Space Center &lpar;video&rpar;](https://www.space.com/entertainment/space-movies-shows/apple-tvs-fraggle-rock-a-holiday-gift-has-the-fraggles-exploring-nasas-kennedy-space-center-video)
+- [Dark energy may emerge from the same force that holds the universe together](https://www.space.com/astronomy/dark-universe/dark-energy-may-emerge-from-the-same-force-that-holds-the-universe-together)
 <!-- BLOG-POST-LIST:END -->
 
 ---
