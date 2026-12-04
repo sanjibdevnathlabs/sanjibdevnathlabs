@@ -146,11 +146,11 @@ I'm a software developer passionate about designing and building applications wi
 ### 📕 Latest interesting Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [A stolen NASA moon rover wheel ended up for sale on Facebook — and landed a contractor in handcuffs](https://www.space.com/space-exploration/a-stolen-nasa-moon-rover-wheel-ended-up-for-sale-on-facebook-and-landed-a-contractor-in-handcuffs)
+- [&#39;Alien Trilogy: Definitive Edition&#39; is bringing the classic 90s sci-fi shooter to modern consoles and PC in 2027](https://www.space.com/entertainment/space-games/alien-trilogy-definitive-edition-is-bringing-the-classic-90s-sci-fi-shooter-to-modern-consoles-and-pc-in-2027)
+- [SpaceX launches 4 Earth-observing radar satellites, and 1 mystery spacecraft, to orbit from Florida &lpar;video&rpar;](https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-4-earth-observing-radar-satellites-and-1-mystery-spacecraft-to-orbit-from-florida-video)
+- [The Geminid meteor shower has begun! What to expect from one of the best shooting star displays of 2026](https://www.space.com/stargazing/meteor-showers/the-geminid-meteor-shower-has-begun-what-to-expect-from-one-of-the-best-shooting-star-displays-of-2026)
 - [Tiny tardigrades could survive on Mars for 1,000 years, scientists say](https://www.space.com/astronomy/mars/tiny-tardigrades-could-survive-on-mars-for-1-000-years-scientists-say)
-- [On this day in space! Dec. 3, 2014: Japan launches Hayabusa2 to grab samples of asteroid Ryugu and return them to Earth](https://www.space.com/space-exploration/on-this-day-in-space-december-3-2026)
-- [Rocket megadeal: Amazon buys 120 launches on Blue Origin&#39;s powerful New Glenn](https://www.space.com/space-exploration/launches-spacecraft/rocket-megadeal-amazon-buys-120-launches-on-blue-origins-powerful-new-glenn)
-- [&#39;Voltron&#39; movie gets its 1st teaser trailer, packed with giant mechs, &#39;80s nostalgia, and Henry Cavill &lpar;video&rpar;](https://www.space.com/entertainment/space-movies-shows/voltron-movie-gets-its-1st-teaser-trailer-packed-with-giant-mechs-80s-nostalgia-and-henry-cavill-video)
-- [Winter stars seem brighter — but not for the reason you might think](https://www.space.com/stargazing/winter-stars-seem-brighter-but-not-for-the-reason-you-might-think)
 <!-- BLOG-POST-LIST:END -->
 
 ---
