@@ -146,11 +146,11 @@ I'm a software developer passionate about designing and building applications wi
 ### 📕 Latest interesting Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
-- [Robotic arm snags cargo spacecraft high above Earth | Space photo of the day for Dec. 3, 2026](https://www.space.com/space-exploration/international-space-station/robotic-arm-snags-cargo-spacecraft-high-above-earth-space-photo-of-the-day-for-dec-3-2026)
-- [Russia tells the UN it will no longer report its military satellites, violating a 50-year agreement](https://www.space.com/space-exploration/satellites/russia-stops-reporting-its-military-satellites-violating-a-50-year-international-agreement)
-- [NASA&#39;s Europa Clipper slingshots around Earth today on its way to the Jupiter system](https://www.space.com/space-exploration/launches-spacecraft/nasas-europa-clipper-slingshots-around-earth-today-on-its-way-to-the-jupiter-system)
-- [Apple TV&#39;s &#39;Fraggle Rock: A Holiday Gift&#39; has the Fraggles exploring NASA&#39;s Kennedy Space Center &lpar;video&rpar;](https://www.space.com/entertainment/space-movies-shows/apple-tvs-fraggle-rock-a-holiday-gift-has-the-fraggles-exploring-nasas-kennedy-space-center-video)
-- [Dark energy may emerge from the same force that holds the universe together](https://www.space.com/astronomy/dark-universe/dark-energy-may-emerge-from-the-same-force-that-holds-the-universe-together)
+- [Tiny tardigrades could survive on Mars for 1,000 years, scientists say](https://www.space.com/astronomy/mars/tiny-tardigrades-could-survive-on-mars-for-1-000-years-scientists-say)
+- [On this day in space! Dec. 3, 2014: Japan launches Hayabusa2 to grab samples of asteroid Ryugu and return them to Earth](https://www.space.com/space-exploration/on-this-day-in-space-december-3-2026)
+- [Rocket megadeal: Amazon buys 120 launches on Blue Origin&#39;s powerful New Glenn](https://www.space.com/space-exploration/launches-spacecraft/rocket-megadeal-amazon-buys-120-launches-on-blue-origins-powerful-new-glenn)
+- [&#39;Voltron&#39; movie gets its 1st teaser trailer, packed with giant mechs, &#39;80s nostalgia, and Henry Cavill &lpar;video&rpar;](https://www.space.com/entertainment/space-movies-shows/voltron-movie-gets-its-1st-teaser-trailer-packed-with-giant-mechs-80s-nostalgia-and-henry-cavill-video)
+- [Winter stars seem brighter — but not for the reason you might think](https://www.space.com/stargazing/winter-stars-seem-brighter-but-not-for-the-reason-you-might-think)
 <!-- BLOG-POST-LIST:END -->
 
 ---
