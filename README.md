@@ -134,11 +134,11 @@ I'm a software developer passionate about designing and building applications wi
 ### 📺 Latest Interesting YouTube Videos
 
 <!-- YOUTUBE:START -->
+- [I tried Amazon&#39;s new open-weight model... can it beat China?](https://www.youtube.com/watch?v=jB7dhzsucMs)
+- [AI Math Proofs, The Factorization Analogy- Computerphile](https://www.youtube.com/shorts/lu3m3ROlnfE)
+- [The Math that Protects Your Data - Computerphile](https://www.youtube.com/shorts/2EJh6l_JXss)
 - [Building Climate and Energy Resilience through Education Live Webcast](https://www.youtube.com/watch?v=uqFwmaLoQcw)
 - [This is Why Your Bank Security is Just Fine &lpar;for now!&rpar; - Computerphile](https://www.youtube.com/shorts/yqXJsX9E5tk)
-- [Can We Trust an AI Proof of the Riemann Hypothesis? - Computerphile](https://www.youtube.com/watch?v=2xupbb_ULxg)
-- [Did AI just crack the 49 year old math that secures the internet?](https://www.youtube.com/watch?v=_uakNjlJ718)
-- [n8n Just Made an AI Agent &lpar;and It&#39;s Open Source&rpar;](https://www.youtube.com/shorts/s4Fh_ETx6wE)
 <!-- YOUTUBE:END -->
 
 ---
