@@ -146,11 +146,11 @@ I'm a software developer passionate about designing and building applications wi
 ### 📕 Latest interesting Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [On this day in space! Dec. 5, 2014: NASA&#39;s Orion spacecraft for the moon launches on 1st uncrewed test flight](https://www.space.com/space-exploration/on-this-day-in-space-december-5-2026)
+- [Where do fast radio bursts come from?](https://www.space.com/astronomy/where-do-fast-radio-bursts-come-from)
+- [Hazy exoplanet atmospheres might fuel the chemistry of life, scientists say](https://www.space.com/astronomy/exoplanets/hazy-exoplanet-atmospheres-might-fuel-the-chemistry-of-life-scientists-say)
 - [How Brad Bird&#39;s &#39;Ray Gunn&#39; blends Art Deco, film noir, jet packs, and laser guns to build the sci-fi megacity of Metropia &lpar;interview&rpar;](https://www.space.com/entertainment/space-movies-shows/how-brad-birds-ray-gunn-blends-art-deco-film-noir-jet-packs-and-laser-guns-to-build-the-sci-fi-megacity-of-metropia-interview)
 - [On this day in space! Dec. 4, 1965: NASA launches Gemini 7 astronauts on 2-week test flight to make the 1st-ever orbital rendezvous](https://www.space.com/space-exploration/on-this-day-in-space-december-4-2026)
-- [We chat to Fraggles Gobo and Wembley about rockets, &#39;outer space&#39;, and spreading holiday cheer in Apple TV&#39;s &#39;Fraggle Rock: A Holiday Gift&#39; &lpar;video&rpar;](https://www.space.com/entertainment/space-movies-shows/we-chat-to-fraggles-gobo-and-wembley-about-rockets-outer-space-and-spreading-holiday-cheer-in-apple-tvs-fraggle-rock-a-holiday-gift-video)
-- [Private Blue Ghost moon lander passes critical review ahead of 2029 launch to the lunar south pole](https://www.space.com/space-exploration/private-blue-ghost-moon-lander-passes-critical-review-ahead-of-2029-launch-to-the-lunar-south-pole)
-- [The crescent moon forms a cosmic triangle with Venus and the bright star Spica before dawn on Dec. 5](https://www.space.com/stargazing/the-crescent-moon-forms-a-cosmic-triangle-with-venus-and-the-bright-star-spica-before-dawn-on-dec-5)
 <!-- BLOG-POST-LIST:END -->
 
 ---
