@@ -134,11 +134,11 @@ I'm a software developer passionate about designing and building applications wi
 ### 📺 Latest Interesting YouTube Videos
 
 <!-- YOUTUBE:START -->
+- [Quantum Computer Bigger than the Observable Universe? - Computerphile](https://www.youtube.com/shorts/wD6PIkC2mBg)
+- [I Deepfaked Myself in 20 Minutes](https://www.youtube.com/shorts/kCZQqDtu0J0)
 - [3 CCNA Questions Most People Get Wrong](https://www.youtube.com/shorts/CQKLEqgf9GQ)
 - [I tried Amazon&#39;s new open-weight model... can it beat China?](https://www.youtube.com/watch?v=jB7dhzsucMs)
 - [AI Math Proofs, The Factorization Analogy- Computerphile](https://www.youtube.com/shorts/lu3m3ROlnfE)
-- [The Math that Protects Your Data - Computerphile](https://www.youtube.com/shorts/2EJh6l_JXss)
-- [Building Climate and Energy Resilience through Education Live Webcast](https://www.youtube.com/watch?v=uqFwmaLoQcw)
 <!-- YOUTUBE:END -->
 
 ---
