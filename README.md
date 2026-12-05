@@ -146,11 +146,11 @@ I'm a software developer passionate about designing and building applications wi
 ### 📕 Latest interesting Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
-- [A stolen NASA moon rover wheel ended up for sale on Facebook — and landed a contractor in handcuffs](https://www.space.com/space-exploration/a-stolen-nasa-moon-rover-wheel-ended-up-for-sale-on-facebook-and-landed-a-contractor-in-handcuffs)
-- [&#39;Alien Trilogy: Definitive Edition&#39; is bringing the classic 90s sci-fi shooter to modern consoles and PC in 2027](https://www.space.com/entertainment/space-games/alien-trilogy-definitive-edition-is-bringing-the-classic-90s-sci-fi-shooter-to-modern-consoles-and-pc-in-2027)
-- [SpaceX launches 4 Earth-observing radar satellites, and 1 mystery spacecraft, to orbit from Florida &lpar;video&rpar;](https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-4-earth-observing-radar-satellites-and-1-mystery-spacecraft-to-orbit-from-florida-video)
-- [The Geminid meteor shower has begun! What to expect from one of the best shooting star displays of 2026](https://www.space.com/stargazing/meteor-showers/the-geminid-meteor-shower-has-begun-what-to-expect-from-one-of-the-best-shooting-star-displays-of-2026)
-- [Tiny tardigrades could survive on Mars for 1,000 years, scientists say](https://www.space.com/astronomy/mars/tiny-tardigrades-could-survive-on-mars-for-1-000-years-scientists-say)
+- [How Brad Bird&#39;s &#39;Ray Gunn&#39; blends Art Deco, film noir, jet packs, and laser guns to build the sci-fi megacity of Metropia &lpar;interview&rpar;](https://www.space.com/entertainment/space-movies-shows/how-brad-birds-ray-gunn-blends-art-deco-film-noir-jet-packs-and-laser-guns-to-build-the-sci-fi-megacity-of-metropia-interview)
+- [On this day in space! Dec. 4, 1965: NASA launches Gemini 7 astronauts on 2-week test flight to make the 1st-ever orbital rendezvous](https://www.space.com/space-exploration/on-this-day-in-space-december-4-2026)
+- [We chat to Fraggles Gobo and Wembley about rockets, &#39;outer space&#39;, and spreading holiday cheer in Apple TV&#39;s &#39;Fraggle Rock: A Holiday Gift&#39; &lpar;video&rpar;](https://www.space.com/entertainment/space-movies-shows/we-chat-to-fraggles-gobo-and-wembley-about-rockets-outer-space-and-spreading-holiday-cheer-in-apple-tvs-fraggle-rock-a-holiday-gift-video)
+- [Private Blue Ghost moon lander passes critical review ahead of 2029 launch to the lunar south pole](https://www.space.com/space-exploration/private-blue-ghost-moon-lander-passes-critical-review-ahead-of-2029-launch-to-the-lunar-south-pole)
+- [The crescent moon forms a cosmic triangle with Venus and the bright star Spica before dawn on Dec. 5](https://www.space.com/stargazing/the-crescent-moon-forms-a-cosmic-triangle-with-venus-and-the-bright-star-spica-before-dawn-on-dec-5)
 <!-- BLOG-POST-LIST:END -->
 
 ---
