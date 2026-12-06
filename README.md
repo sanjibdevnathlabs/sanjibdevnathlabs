@@ -146,11 +146,11 @@ I'm a software developer passionate about designing and building applications wi
 ### 📕 Latest interesting Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
-- [SpaceX launches classified spy satellites from California for US National Reconnaissance Office &lpar;photos&rpar;](https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-classified-spy-satellites-from-california-for-us-national-reconnaissance-office-photos)
+- [On this day in space! Dec. 6, 1998: Astronauts officially begin construction of the International Space Station](https://www.space.com/space-exploration/on-this-day-in-space-december-6-2026)
+- [Do black holes destroy information?](https://www.space.com/astronomy/black-holes/do-black-holes-destroy-information)
+- [SpaceX launches classified spy satellites from California for US National Reconnaissance Office &lpar;video, photos&rpar;](https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-classified-spy-satellites-from-california-for-us-national-reconnaissance-office-photos)
 - [On this day in space! Dec. 5, 2014: NASA&#39;s Orion spacecraft for the moon launches on 1st uncrewed test flight](https://www.space.com/space-exploration/on-this-day-in-space-december-5-2026)
 - [Where do fast radio bursts come from?](https://www.space.com/astronomy/where-do-fast-radio-bursts-come-from)
-- [Hazy exoplanet atmospheres might fuel the chemistry of life, scientists say](https://www.space.com/astronomy/exoplanets/hazy-exoplanet-atmospheres-might-fuel-the-chemistry-of-life-scientists-say)
-- [How Brad Bird&#39;s &#39;Ray Gunn&#39; blends Art Deco, film noir, jet packs, and laser guns to build the sci-fi megacity of Metropia &lpar;interview&rpar;](https://www.space.com/entertainment/space-movies-shows/how-brad-birds-ray-gunn-blends-art-deco-film-noir-jet-packs-and-laser-guns-to-build-the-sci-fi-megacity-of-metropia-interview)
 <!-- BLOG-POST-LIST:END -->
 
 ---
