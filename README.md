@@ -146,11 +146,11 @@ I'm a software developer passionate about designing and building applications wi
 ### 📕 Latest interesting Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [Pollution and collision risks: Opponents look to overturn approval of 1 million SpaceX data-center satellites](https://www.space.com/space-exploration/satellites/pollution-and-collision-risks-opponents-look-to-overturn-approval-of-1-million-spacex-data-center-satellites)
+- [NASA reveals 1st images from the Roman Space Telescope today: Watch it live](https://www.space.com/astronomy/nasa-will-release-the-1st-images-from-the-roman-space-telescope-today-watch-it-live)
 - [&#39;Star Trek VI: The Undiscovered Country&#39; at 35: This Cold War allegory was a fitting send-off for the Enterprise crew](https://www.space.com/entertainment/space-movies-shows/star-trek-vi-the-undiscovered-country-at-35-this-cold-war-allegory-was-a-fitting-send-off-for-the-enterprise-crew)
 - [On this day in space! Dec. 6, 1998: Astronauts officially begin construction of the International Space Station](https://www.space.com/space-exploration/on-this-day-in-space-december-6-2026)
 - [Do black holes destroy information?](https://www.space.com/astronomy/black-holes/do-black-holes-destroy-information)
-- [SpaceX launches classified spy satellites from California for US National Reconnaissance Office &lpar;video, photos&rpar;](https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-classified-spy-satellites-from-california-for-us-national-reconnaissance-office-photos)
-- [On this day in space! Dec. 5, 2014: NASA&#39;s Orion spacecraft for the moon launches on 1st uncrewed test flight](https://www.space.com/space-exploration/on-this-day-in-space-december-5-2026)
 <!-- BLOG-POST-LIST:END -->
 
 ---
