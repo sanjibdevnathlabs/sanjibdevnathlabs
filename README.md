@@ -146,11 +146,11 @@ I'm a software developer passionate about designing and building applications wi
 ### 📕 Latest interesting Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [NASA&#39;s Roman Space Telescope takes a stunning look at &#39;cosmic bubble gum&#39; | Space photo of the day for Dec. 8, 2026](https://www.space.com/astronomy/nasas-roman-space-telescope-takes-a-stunning-look-at-cosmic-bubble-gum-space-photo-of-the-day-for-dec-8-2026)
+- [Future NASA missions face safety and success risks after Goddard cuts, report says](https://www.space.com/space-exploration/future-nasa-missions-face-safety-and-success-risks-after-goddard-cuts-report-says)
+- [James Webb Space Telescope reveals how the universe&#39;s most hellish worlds are made](https://www.space.com/astronomy/exoplanets/james-webb-space-telescope-reveals-how-the-universes-most-hellish-worlds-are-made)
+- [‘We have a working telescope’: NASA chief says the 1st Roman Space Telescope images are amazing — and a big relief](https://www.space.com/astronomy/we-have-a-working-telescope-nasa-chief-says-the-1st-roman-space-telescope-images-are-amazing-and-a-big-relief)
 - [How to watch &#39;Klara and the Sun&#39; online — stream the Kazuo Ishiguro adaptation from anywhere](https://www.space.com/entertainment/space-movies-shows/watch-klara-and-the-sun-online-stream-the-kazuo-ishiguro-adaptation-from-anywhere)
-- [On this day in space! Dec. 7, 1972: NASA launches Apollo 17 astronauts on the last crewed flight to the moon of the 20th century](https://www.space.com/space-exploration/on-this-day-in-space-december-7-2026)
-- [NASA unveils stunning 1st images from Nancy Grace Roman Space Telescope to reveal &#39;just how extraordinarily beautiful the universe really is&#39;](https://www.space.com/astronomy/nasa-unveils-first-photos-nancy-grace-roman-space-telescope-stunning-images)
-- [1st trailer for &#39;The Simpsons vs. The Future&#39; drops, spoofing &#39;Avengers: Doomsday&#39; with Homer as Captain America and Bart as Thor &lpar;video&rpar;](https://www.space.com/entertainment/space-movies-shows/1st-trailer-for-the-simpsons-vs-the-future-drops-spoofing-avengers-doomsday-with-homer-as-captain-america-and-bart-as-thor-video)
-- [Watch China&#39;s Tianwen-2 asteroid probe collect rare samples from Earth&#39;s &#39;mini-moon&#39; Kamo&#39;oalewa &lpar;video&rpar;](https://www.space.com/space-exploration/asteroid-comet-missions/watch-chinas-tianwen-2-asteroid-probe-collect-rare-samples-from-earths-mini-moon-kamooalewa-video)
 <!-- BLOG-POST-LIST:END -->
 
 ---
