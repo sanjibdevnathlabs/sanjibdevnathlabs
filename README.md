@@ -146,11 +146,11 @@ I'm a software developer passionate about designing and building applications wi
 ### 📕 Latest interesting Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
-- [Pollution and collision risks: Opponents look to overturn approval of 1 million SpaceX data-center satellites](https://www.space.com/space-exploration/satellites/pollution-and-collision-risks-opponents-look-to-overturn-approval-of-1-million-spacex-data-center-satellites)
-- [NASA reveals 1st images from the Roman Space Telescope today: Watch it live](https://www.space.com/astronomy/nasa-will-release-the-1st-images-from-the-roman-space-telescope-today-watch-it-live)
-- [&#39;Star Trek VI: The Undiscovered Country&#39; at 35: This Cold War allegory was a fitting send-off for the Enterprise crew](https://www.space.com/entertainment/space-movies-shows/star-trek-vi-the-undiscovered-country-at-35-this-cold-war-allegory-was-a-fitting-send-off-for-the-enterprise-crew)
-- [On this day in space! Dec. 6, 1998: Astronauts officially begin construction of the International Space Station](https://www.space.com/space-exploration/on-this-day-in-space-december-6-2026)
-- [Do black holes destroy information?](https://www.space.com/astronomy/black-holes/do-black-holes-destroy-information)
+- [How to watch &#39;Klara and the Sun&#39; online — stream the Kazuo Ishiguro adaptation from anywhere](https://www.space.com/entertainment/space-movies-shows/watch-klara-and-the-sun-online-stream-the-kazuo-ishiguro-adaptation-from-anywhere)
+- [On this day in space! Dec. 7, 1972: NASA launches Apollo 17 astronauts on the last crewed flight to the moon of the 20th century](https://www.space.com/space-exploration/on-this-day-in-space-december-7-2026)
+- [NASA unveils stunning 1st images from Nancy Grace Roman Space Telescope to reveal &#39;just how extraordinarily beautiful the universe really is&#39;](https://www.space.com/astronomy/nasa-unveils-first-photos-nancy-grace-roman-space-telescope-stunning-images)
+- [1st trailer for &#39;The Simpsons vs. The Future&#39; drops, spoofing &#39;Avengers: Doomsday&#39; with Homer as Captain America and Bart as Thor &lpar;video&rpar;](https://www.space.com/entertainment/space-movies-shows/1st-trailer-for-the-simpsons-vs-the-future-drops-spoofing-avengers-doomsday-with-homer-as-captain-america-and-bart-as-thor-video)
+- [Watch China&#39;s Tianwen-2 asteroid probe collect rare samples from Earth&#39;s &#39;mini-moon&#39; Kamo&#39;oalewa &lpar;video&rpar;](https://www.space.com/space-exploration/asteroid-comet-missions/watch-chinas-tianwen-2-asteroid-probe-collect-rare-samples-from-earths-mini-moon-kamooalewa-video)
 <!-- BLOG-POST-LIST:END -->
 
 ---
