@@ -146,11 +146,11 @@ I'm a software developer passionate about designing and building applications wi
 ### 📕 Latest interesting Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [NASA&#39;s Mars Odyssey orbiter ends its record-setting 25-year mission at the Red Planet](https://www.space.com/space-exploration/mars-rovers/nasas-mars-odyssey-orbiter-ends-its-record-setting-25-year-mission-at-the-red-planet)
+- [Satellite data reveals a &#39;somber milestone&#39; about Earth&#39;s climate – is it too late? &#39;It&#39;s really the survival of humanity that&#39;s at stake&#39;](https://www.space.com/science/climate-change/satellite-data-reveals-a-somber-milestone-about-earths-climate-is-it-too-late-its-really-the-survival-of-humanity-thats-at-stake)
 - [On this day space! Dec. 8, 1990: NASA&#39;s Galileo probe to Jupiter flies by Earth &lpar;for the 1st time!&rpar; before heading on to the outer solar system](https://www.space.com/space-exploration/on-this-day-in-space-december-8-2026)
 - [American satellites capture interior of China&#39;s mysterious Shenlong space plane &lpar;photos&rpar;](https://www.space.com/space-exploration/launches-spacecraft/american-satellites-capture-interior-of-chinas-mysterious-shenlong-space-plane-photos)
 - [Ripples in spacetime from black hole collisions fail to reveal the secrets of event horizons](https://www.space.com/astronomy/black-holes/ripples-in-spacetime-from-black-hole-collisions-fail-to-reveal-the-secrets-of-event-horizons)
-- [&#39;Zoom in!&#39; Scientists urge you to explore amazing 1st images from the Roman Space Telescope](https://www.space.com/astronomy/zoom-in-scientists-urge-you-to-explore-amazing-1st-images-from-the-roman-space-telescope)
-- [Earth&#39;s &#39;temporary moon&#39; QQ8 drifts away from our planet into deep space](https://www.space.com/astronomy/earth/earths-temporary-moon-qq8-drifts-away-from-our-planet-into-deep-space)
 <!-- BLOG-POST-LIST:END -->
 
 ---
