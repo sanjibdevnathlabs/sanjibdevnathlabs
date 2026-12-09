@@ -146,11 +146,11 @@ I'm a software developer passionate about designing and building applications wi
 ### 📕 Latest interesting Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
-- [NASA&#39;s Roman Space Telescope takes a stunning look at &#39;cosmic bubble gum&#39; | Space photo of the day for Dec. 8, 2026](https://www.space.com/astronomy/nasas-roman-space-telescope-takes-a-stunning-look-at-cosmic-bubble-gum-space-photo-of-the-day-for-dec-8-2026)
-- [Future NASA missions face safety and success risks after Goddard cuts, report says](https://www.space.com/space-exploration/future-nasa-missions-face-safety-and-success-risks-after-goddard-cuts-report-says)
-- [James Webb Space Telescope reveals how the universe&#39;s most hellish worlds are made](https://www.space.com/astronomy/exoplanets/james-webb-space-telescope-reveals-how-the-universes-most-hellish-worlds-are-made)
-- [‘We have a working telescope’: NASA chief says the 1st Roman Space Telescope images are amazing — and a big relief](https://www.space.com/astronomy/we-have-a-working-telescope-nasa-chief-says-the-1st-roman-space-telescope-images-are-amazing-and-a-big-relief)
-- [How to watch &#39;Klara and the Sun&#39; online — stream the Kazuo Ishiguro adaptation from anywhere](https://www.space.com/entertainment/space-movies-shows/watch-klara-and-the-sun-online-stream-the-kazuo-ishiguro-adaptation-from-anywhere)
+- [On this day space! Dec. 8, 1990: NASA&#39;s Galileo probe to Jupiter flies by Earth &lpar;for the 1st time!&rpar; before heading on to the outer solar system](https://www.space.com/space-exploration/on-this-day-in-space-december-8-2026)
+- [American satellites capture interior of China&#39;s mysterious Shenlong space plane &lpar;photos&rpar;](https://www.space.com/space-exploration/launches-spacecraft/american-satellites-capture-interior-of-chinas-mysterious-shenlong-space-plane-photos)
+- [Ripples in spacetime from black hole collisions fail to reveal the secrets of event horizons](https://www.space.com/astronomy/black-holes/ripples-in-spacetime-from-black-hole-collisions-fail-to-reveal-the-secrets-of-event-horizons)
+- [&#39;Zoom in!&#39; Scientists urge you to explore amazing 1st images from the Roman Space Telescope](https://www.space.com/astronomy/zoom-in-scientists-urge-you-to-explore-amazing-1st-images-from-the-roman-space-telescope)
+- [Earth&#39;s &#39;temporary moon&#39; QQ8 drifts away from our planet into deep space](https://www.space.com/astronomy/earth/earths-temporary-moon-qq8-drifts-away-from-our-planet-into-deep-space)
 <!-- BLOG-POST-LIST:END -->
 
 ---
