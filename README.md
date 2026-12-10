@@ -146,11 +146,11 @@ I'm a software developer passionate about designing and building applications wi
 ### 📕 Latest interesting Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
-- [NASA&#39;s Mars Odyssey orbiter ends its record-setting 25-year mission at the Red Planet](https://www.space.com/space-exploration/mars-rovers/nasas-mars-odyssey-orbiter-ends-its-record-setting-25-year-mission-at-the-red-planet)
-- [Satellite data reveals a &#39;somber milestone&#39; about Earth&#39;s climate – is it too late? &#39;It&#39;s really the survival of humanity that&#39;s at stake&#39;](https://www.space.com/science/climate-change/satellite-data-reveals-a-somber-milestone-about-earths-climate-is-it-too-late-its-really-the-survival-of-humanity-thats-at-stake)
-- [On this day space! Dec. 8, 1990: NASA&#39;s Galileo probe to Jupiter flies by Earth &lpar;for the 1st time!&rpar; before heading on to the outer solar system](https://www.space.com/space-exploration/on-this-day-in-space-december-8-2026)
-- [American satellites capture interior of China&#39;s mysterious Shenlong space plane &lpar;photos&rpar;](https://www.space.com/space-exploration/launches-spacecraft/american-satellites-capture-interior-of-chinas-mysterious-shenlong-space-plane-photos)
-- [Ripples in spacetime from black hole collisions fail to reveal the secrets of event horizons](https://www.space.com/astronomy/black-holes/ripples-in-spacetime-from-black-hole-collisions-fail-to-reveal-the-secrets-of-event-horizons)
+- [&#39;Somehow, Dark Helmet has returned!&#39; as &#39;Spaceballs: The New One&#39; drops 1st tantalizing trailer and poster &lpar;video&rpar;](https://www.space.com/entertainment/space-movies-shows/somehow-dark-helmet-has-returned-as-spaceballs-the-new-one-drops-1st-tantalizing-trailer-and-poster-video)
+- [On this day in space! Dec. 9, 2006: Christer Fuglesang, the 1st Swedish astronaut in space, launches to the International Space Station on a NASA shuttle](https://www.space.com/space-exploration/on-this-day-in-space-december-9-2026)
+- [SpaceGodzilla strikes Earth in bombastic 1st trailer for &#39;Godzilla x Kong: Supernova&#39; &lpar;video&rpar;](https://www.space.com/entertainment/space-movies-shows/spacegodzilla-strikes-earth-in-bombastic-first-trailer-for-godzilla-x-kong-supernova-video)
+- [NASA taps Italian Space Agency to build Moon Base habitat module](https://www.space.com/space-exploration/artemis/nasa-taps-italian-space-agency-to-build-moon-base-habitat-module)
+- [SpaceX ships Super Heavy booster to Florida ahead of 1st Starship launch from Space Coast &lpar;photos&rpar;](https://www.space.com/space-exploration/launches-spacecraft/spacex-ships-super-heavy-booster-to-florida-ahead-of-1st-starship-launch-from-space-coast-photos)
 <!-- BLOG-POST-LIST:END -->
 
 ---
