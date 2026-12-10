@@ -146,11 +146,11 @@ I'm a software developer passionate about designing and building applications wi
 ### 📕 Latest interesting Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
-- [&#39;Somehow, Dark Helmet has returned!&#39; as &#39;Spaceballs: The New One&#39; drops 1st tantalizing trailer and poster &lpar;video&rpar;](https://www.space.com/entertainment/space-movies-shows/somehow-dark-helmet-has-returned-as-spaceballs-the-new-one-drops-1st-tantalizing-trailer-and-poster-video)
-- [On this day in space! Dec. 9, 2006: Christer Fuglesang, the 1st Swedish astronaut in space, launches to the International Space Station on a NASA shuttle](https://www.space.com/space-exploration/on-this-day-in-space-december-9-2026)
-- [SpaceGodzilla strikes Earth in bombastic 1st trailer for &#39;Godzilla x Kong: Supernova&#39; &lpar;video&rpar;](https://www.space.com/entertainment/space-movies-shows/spacegodzilla-strikes-earth-in-bombastic-first-trailer-for-godzilla-x-kong-supernova-video)
-- [NASA taps Italian Space Agency to build Moon Base habitat module](https://www.space.com/space-exploration/artemis/nasa-taps-italian-space-agency-to-build-moon-base-habitat-module)
-- [SpaceX ships Super Heavy booster to Florida ahead of 1st Starship launch from Space Coast &lpar;photos&rpar;](https://www.space.com/space-exploration/launches-spacecraft/spacex-ships-super-heavy-booster-to-florida-ahead-of-1st-starship-launch-from-space-coast-photos)
+- [&#39;Galileo&#39; the Musical: Neil deGrasse Tyson says &#39;I wept&#39; during emotional telescope scene](https://www.space.com/entertainment/galileo-the-musical-neil-degrasse-tyson-says-i-wept-during-emotional-telescope-scene)
+- [Is Canon’s mirrorless video camera a stellar choice for astrophotography?](https://www.space.com/stargazing/skywatching-kit/is-canons-mirrorless-video-camera-a-stellar-choice-for-astrophotography)
+- [James Webb Space Telescope discovers some planets might flare like stars: &#39;We&#39;re seeing a lot of things that we&#39;ve never seen before&#39;](https://www.space.com/astronomy/exoplanets/james-webb-space-telescope-discovers-some-planets-might-flare-like-stars-were-seeing-a-lot-of-things-that-weve-never-seen-before)
+- [Monster solar storms may be triggered by colliding sunspots, study suggests](https://www.space.com/astronomy/sun/monster-solar-storms-may-be-triggered-by-colliding-sunspots-study-suggests)
+- [China&#39;s Tiangong space station photobombs Jupiter | Space photo of the day for Dec. 10, 2026](https://www.space.com/stargazing/astrophotography/chinas-space-station-photobombs-jupiter-space-photo-of-the-day-for-dec-10-2026)
 <!-- BLOG-POST-LIST:END -->
 
 ---
