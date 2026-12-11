@@ -146,11 +146,11 @@ I'm a software developer passionate about designing and building applications wi
 ### 📕 Latest interesting Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
-- [&#39;Galileo&#39; the Musical: Neil deGrasse Tyson says &#39;I wept&#39; during emotional telescope scene](https://www.space.com/entertainment/galileo-the-musical-neil-degrasse-tyson-says-i-wept-during-emotional-telescope-scene)
-- [Is Canon’s mirrorless video camera a stellar choice for astrophotography?](https://www.space.com/stargazing/skywatching-kit/is-canons-mirrorless-video-camera-a-stellar-choice-for-astrophotography)
-- [James Webb Space Telescope discovers some planets might flare like stars: &#39;We&#39;re seeing a lot of things that we&#39;ve never seen before&#39;](https://www.space.com/astronomy/exoplanets/james-webb-space-telescope-discovers-some-planets-might-flare-like-stars-were-seeing-a-lot-of-things-that-weve-never-seen-before)
-- [Monster solar storms may be triggered by colliding sunspots, study suggests](https://www.space.com/astronomy/sun/monster-solar-storms-may-be-triggered-by-colliding-sunspots-study-suggests)
-- [China&#39;s Tiangong space station photobombs Jupiter | Space photo of the day for Dec. 10, 2026](https://www.space.com/stargazing/astrophotography/chinas-space-station-photobombs-jupiter-space-photo-of-the-day-for-dec-10-2026)
+- [Processing a 10-billion-pixel picture: How the Roman Space Telescope&#39;s gorgeous images are made](https://www.space.com/astronomy/processing-a-10-billion-pixel-picture-how-the-roman-space-telescopes-gorgeous-images-are-made)
+- [&#39;Spaceballs: The New One&#39;: 20 movie references and callbacks we spotted in the hilarious new trailer](https://www.space.com/entertainment/space-movies-shows/spaceballs-the-new-one-20-movie-references-and-callbacks-we-spotted-in-the-hilarious-new-trailer)
+- [The mystery of a distant &#39;dead&#39; galaxy deepens as its cause of death is called into question](https://www.space.com/astronomy/galaxies/the-mystery-of-a-distant-dead-galaxy-deepens-as-its-cause-of-death-is-called-into-question)
+- [10,000 Starship launches per year? Audacious cadence won&#39;t affect air travel, SpaceX says](https://www.space.com/space-exploration/launches-spacecraft/10-000-starship-launches-per-year-audacious-cadence-wont-affect-air-travel-spacex-says)
+- [On this day in space! Dec. 10, 1977: The Soviet Union launches the 1st long-duration crewed spaceflight to the Salyut 6 space station](https://www.space.com/space-exploration/on-this-day-in-space-december-10-2026)
 <!-- BLOG-POST-LIST:END -->
 
 ---
