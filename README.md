@@ -146,11 +146,11 @@ I'm a software developer passionate about designing and building applications wi
 ### 📕 Latest interesting Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
-- [Processing a 10-billion-pixel picture: How the Roman Space Telescope&#39;s gorgeous images are made](https://www.space.com/astronomy/processing-a-10-billion-pixel-picture-how-the-roman-space-telescopes-gorgeous-images-are-made)
-- [&#39;Spaceballs: The New One&#39;: 20 movie references and callbacks we spotted in the hilarious new trailer](https://www.space.com/entertainment/space-movies-shows/spaceballs-the-new-one-20-movie-references-and-callbacks-we-spotted-in-the-hilarious-new-trailer)
-- [The mystery of a distant &#39;dead&#39; galaxy deepens as its cause of death is called into question](https://www.space.com/astronomy/galaxies/the-mystery-of-a-distant-dead-galaxy-deepens-as-its-cause-of-death-is-called-into-question)
-- [10,000 Starship launches per year? Audacious cadence won&#39;t affect air travel, SpaceX says](https://www.space.com/space-exploration/launches-spacecraft/10-000-starship-launches-per-year-audacious-cadence-wont-affect-air-travel-spacex-says)
-- [On this day in space! Dec. 10, 1977: The Soviet Union launches the 1st long-duration crewed spaceflight to the Salyut 6 space station](https://www.space.com/space-exploration/on-this-day-in-space-december-10-2026)
+- [On this day in space! Dec. 11, 1972: NASA&#39;s Apollo 17 astronauts land on the moon, the last crewed lunar landing of the 20st century](https://www.space.com/space-exploration/on-this-day-in-space-december-11-2026)
+- [Too cold for meteors? How to make your camera watch the Geminid meteor shower for you](https://www.space.com/stargazing/too-cold-for-meteors-how-to-make-your-camera-watch-the-geminid-meteor-shower-for-you)
+- [Hannukah in space! NASA astronaut spins a dreidel aboard the International Space Station &lpar;video&rpar;](https://www.space.com/space-exploration/human-spaceflight/hannukah-in-space-nasa-astronaut-spins-a-dreidel-aboard-the-international-space-station-video)
+- [Watch the Geminid meteor shower peak online with these free livestreams](https://www.space.com/stargazing/meteor-showers/watch-the-geminid-meteor-shower-peak-online-with-these-free-livestreams)
+- [Not guilty! Black holes may not kill their galaxies after all](https://www.space.com/astronomy/black-holes/not-guilty-black-holes-may-not-kill-their-galaxies-after-all)
 <!-- BLOG-POST-LIST:END -->
 
 ---
