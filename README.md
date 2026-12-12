@@ -146,11 +146,11 @@ I'm a software developer passionate about designing and building applications wi
 ### 📕 Latest interesting Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [Geminid meteor shower weather forecast: Will skies be clear across the US on Dec. 13-14?](https://www.space.com/stargazing/meteor-showers/geminid-meteor-shower-weather-forecast-will-skies-be-clear-across-the-us-on-dec-13-14)
+- [On this day in space! Dec. 12, 1967: NASA preps Pioneer 8 spacecraft to launch on a mission to study the sun](https://www.space.com/space-exploration/on-this-day-in-space-december-12-2026)
+- [Watch an exclusive clip from NOVA&#39;s new Vera C. Rubin Telescope special, &#39;Universe in Motion&#39; &lpar;video&rpar;](https://www.space.com/astronomy/watch-an-exclusive-clip-from-novas-new-vera-c-rubin-telescope-special-universe-in-motion-video)
+- [The Geminid meteor shower peaks Dec. 13-14 with up to 150 meteors per hour: Here&#39;s how to see it](https://www.space.com/stargazing/meteor-showers/the-geminid-meteor-shower-peaks-dec-13-14-with-up-to-150-meteors-per-hour-heres-how-to-see-it)
 - [On this day in space! Dec. 11, 1972: NASA&#39;s Apollo 17 astronauts land on the moon, the last crewed lunar landing of the 20st century](https://www.space.com/space-exploration/on-this-day-in-space-december-11-2026)
-- [Too cold for meteors? How to make your camera watch the Geminid meteor shower for you](https://www.space.com/stargazing/too-cold-for-meteors-how-to-make-your-camera-watch-the-geminid-meteor-shower-for-you)
-- [Hannukah in space! NASA astronaut spins a dreidel aboard the International Space Station &lpar;video&rpar;](https://www.space.com/space-exploration/human-spaceflight/hannukah-in-space-nasa-astronaut-spins-a-dreidel-aboard-the-international-space-station-video)
-- [Watch the Geminid meteor shower peak online with these free livestreams](https://www.space.com/stargazing/meteor-showers/watch-the-geminid-meteor-shower-peak-online-with-these-free-livestreams)
-- [Not guilty! Black holes may not kill their galaxies after all](https://www.space.com/astronomy/black-holes/not-guilty-black-holes-may-not-kill-their-galaxies-after-all)
 <!-- BLOG-POST-LIST:END -->
 
 ---
