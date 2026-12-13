@@ -134,11 +134,11 @@ I'm a software developer passionate about designing and building applications wi
 ### 📺 Latest Interesting YouTube Videos
 
 <!-- YOUTUBE:START -->
+- [SQL Injection... but for the WHOLE Server? - Computerphile](https://www.youtube.com/shorts/4PvhuZ7l758)
+- [Do You Know What AI Is Running in Your Company Right Now?](https://www.youtube.com/shorts/c0Q4TW7bVcY)
 - [The company that guards your secrets just lost its own...](https://www.youtube.com/watch?v=JQ9DVTD6fGw)
 - [How to sneak &#39;Illegal&#39; characters into Windows - Computerphile](https://www.youtube.com/shorts/-mv11Y4VGIU)
 - [Microsoft&#39;s ASP.net vulnerability: NemesIIS - Computerphile](https://www.youtube.com/watch?v=Id6T3Bv5BKc)
-- [Anthropic&#39;s mathematician is hiding his work from OpenAI...](https://www.youtube.com/watch?v=UiZvk0CbId4)
-- [Give Me 8 Minutes and Docker Will Finally Make Sense](https://www.youtube.com/watch?v=0spp_CRM3tQ)
 <!-- YOUTUBE:END -->
 
 ---
