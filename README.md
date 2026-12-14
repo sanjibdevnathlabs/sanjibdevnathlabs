@@ -146,11 +146,11 @@ I'm a software developer passionate about designing and building applications wi
 ### 📕 Latest interesting Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
-- [On this day in space! Dec. 13, 2012: China&#39;s Chang&#39;e-2 spacecraft flies by asteroid Toutatis](https://www.space.com/space-exploration/on-this-day-in-space-december-13-2026)
-- [As AI advances, can we still rely on encryption to secure satellite communications? &lpar;op-ed&rpar;](https://www.space.com/space-exploration/satellites/as-ai-advances-can-we-still-rely-on-encryption-to-secure-satellite-communications-op-ed)
-- [&#39;Mars Attacks!&#39; at 30: Why Tim Burton&#39;s box-office bomb is actually a blast](https://www.space.com/entertainment/space-movies-shows/mars-attacks-at-30-why-tim-burtons-box-office-bomb-is-actually-a-blast)
-- [A distant star&#39;s dusty disk may hold a portrait of our solar system as a baby](https://www.space.com/astronomy/exoplanets/a-distant-stars-dusty-disk-may-hold-a-portrait-of-our-solar-system-as-a-baby)
-- [Geminid meteor shower weather forecast: Will skies be clear across the US on Dec. 13-14?](https://www.space.com/stargazing/meteor-showers/geminid-meteor-shower-weather-forecast-will-skies-be-clear-across-the-us-on-dec-13-14)
+- [Sprawling panorama reveals Curiosity&#39;s big year on Mars | Space photo of the day for Dec. 14, 2026](https://www.space.com/space-exploration/mars-rovers/sprawling-panorama-reveals-curiositys-big-year-on-mars-space-photo-of-the-day-for-dec-14-2026)
+- [SpaceX is bringing 1,000 of its Starlink satellites back down to Earth](https://www.space.com/space-exploration/satellites/spacex-is-bringing-1-000-of-its-starlink-satellites-back-down-to-earth)
+- [Canon EOS R1 review: Is the Canon EOS R1 everything astrophotographers dream of?](https://www.space.com/stargazing/skywatching-kit/canon-eos-r1-review-is-the-canon-eos-r1-everything-astrophotographers-dream-of)
+- [What causes the mysterious flashes of light seen in the moon&#39;s Aristarchus crater?](https://www.space.com/astronomy/moon/what-causes-the-mysterious-flashes-of-light-seen-in-the-moons-aristarchus-crater)
+- [Geminid meteor shower 2026 puts on a spectacular show worldwide &lpar;photos&rpar;](https://www.space.com/stargazing/meteor-showers/geminid-meteor-shower-2026-puts-on-a-spectacular-show-worldwide-photos)
 <!-- BLOG-POST-LIST:END -->
 
 ---
