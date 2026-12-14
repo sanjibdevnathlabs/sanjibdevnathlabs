@@ -146,11 +146,11 @@ I'm a software developer passionate about designing and building applications wi
 ### 📕 Latest interesting Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [On this day in space! Dec. 13, 2012: China&#39;s Chang&#39;e-2 spacecraft flies by asteroid Toutatis](https://www.space.com/space-exploration/on-this-day-in-space-december-13-2026)
+- [As AI advances, can we still rely on encryption to secure satellite communications? &lpar;op-ed&rpar;](https://www.space.com/space-exploration/satellites/as-ai-advances-can-we-still-rely-on-encryption-to-secure-satellite-communications-op-ed)
+- [&#39;Mars Attacks!&#39; at 30: Why Tim Burton&#39;s box-office bomb is actually a blast](https://www.space.com/entertainment/space-movies-shows/mars-attacks-at-30-why-tim-burtons-box-office-bomb-is-actually-a-blast)
+- [A distant star&#39;s dusty disk may hold a portrait of our solar system as a baby](https://www.space.com/astronomy/exoplanets/a-distant-stars-dusty-disk-may-hold-a-portrait-of-our-solar-system-as-a-baby)
 - [Geminid meteor shower weather forecast: Will skies be clear across the US on Dec. 13-14?](https://www.space.com/stargazing/meteor-showers/geminid-meteor-shower-weather-forecast-will-skies-be-clear-across-the-us-on-dec-13-14)
-- [On this day in space! Dec. 12, 1967: NASA preps Pioneer 8 spacecraft to launch on a mission to study the sun](https://www.space.com/space-exploration/on-this-day-in-space-december-12-2026)
-- [Watch an exclusive clip from NOVA&#39;s new Vera C. Rubin Telescope special, &#39;Universe in Motion&#39; &lpar;video&rpar;](https://www.space.com/astronomy/watch-an-exclusive-clip-from-novas-new-vera-c-rubin-telescope-special-universe-in-motion-video)
-- [The Geminid meteor shower peaks Dec. 13-14 with up to 150 meteors per hour: Here&#39;s how to see it](https://www.space.com/stargazing/meteor-showers/the-geminid-meteor-shower-peaks-dec-13-14-with-up-to-150-meteors-per-hour-heres-how-to-see-it)
-- [On this day in space! Dec. 11, 1972: NASA&#39;s Apollo 17 astronauts land on the moon, the last crewed lunar landing of the 20st century](https://www.space.com/space-exploration/on-this-day-in-space-december-11-2026)
 <!-- BLOG-POST-LIST:END -->
 
 ---
