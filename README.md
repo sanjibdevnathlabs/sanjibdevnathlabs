@@ -146,11 +146,11 @@ I'm a software developer passionate about designing and building applications wi
 ### 📕 Latest interesting Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
-- [Sprawling panorama reveals Curiosity&#39;s big year on Mars | Space photo of the day for Dec. 14, 2026](https://www.space.com/space-exploration/mars-rovers/sprawling-panorama-reveals-curiositys-big-year-on-mars-space-photo-of-the-day-for-dec-14-2026)
-- [SpaceX is bringing 1,000 of its Starlink satellites back down to Earth](https://www.space.com/space-exploration/satellites/spacex-is-bringing-1-000-of-its-starlink-satellites-back-down-to-earth)
-- [Canon EOS R1 review: Is the Canon EOS R1 everything astrophotographers dream of?](https://www.space.com/stargazing/skywatching-kit/canon-eos-r1-review-is-the-canon-eos-r1-everything-astrophotographers-dream-of)
-- [What causes the mysterious flashes of light seen in the moon&#39;s Aristarchus crater?](https://www.space.com/astronomy/moon/what-causes-the-mysterious-flashes-of-light-seen-in-the-moons-aristarchus-crater)
-- [Geminid meteor shower 2026 puts on a spectacular show worldwide &lpar;photos&rpar;](https://www.space.com/stargazing/meteor-showers/geminid-meteor-shower-2026-puts-on-a-spectacular-show-worldwide-photos)
+- [Astronomers discover 2 supermassive black holes are locked in a record-breaking cosmic embrace](https://www.space.com/astronomy/black-holes/astronomers-discover-2-supermassive-black-holes-are-locked-in-a-record-breaking-cosmic-embrace)
+- [On this day in space! Dec. 14, 1962: NASA&#39;s Mariner 2 spacecraft flies by Venus to make the 1st successful interplanetary flyby](https://www.space.com/space-exploration/on-this-day-in-space-december-14-2026)
+- [SpaceX fires up Super Heavy, welcomes different Starship booster to Florida for 1st Space Coast launch &lpar;video, photos&rpar;](https://www.space.com/space-exploration/launches-spacecraft/spacex-fires-up-super-heavy-welcomes-different-starship-booster-to-florida-for-1st-space-coast-launch-video-photos)
+- [Avengers: Doomsday homework guide: 7 essential post-Endgame movies and shows to watch before Doom arrives](https://www.space.com/entertainment/space-movies-shows/avengers-doomsday-homework-guide-7-essential-post-endgame-movies-and-shows-to-watch-before-doom-arrives)
+- [Surprise! Rocket Lab launches mystery satellite for confidential customer &lpar;photo&rpar;](https://www.space.com/space-exploration/launches-spacecraft/rocket-lab-electron-surprise-launch-confidential-customer-insight-in-shining-armor)
 <!-- BLOG-POST-LIST:END -->
 
 ---
