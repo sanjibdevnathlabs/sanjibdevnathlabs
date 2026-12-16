@@ -146,11 +146,11 @@ I'm a software developer passionate about designing and building applications wi
 ### 📕 Latest interesting Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
-- [Astronomers discover &#39;chemically unique&#39; star that could help hunt for the building blocks of life](https://www.space.com/astronomy/exoplanets/astronomers-discover-chemically-unique-star-that-could-help-hunt-for-the-building-blocks-of-life)
-- [Astronaut captures rare red sprite from ISS | Space photo of the day for Dec. 16, 2026](https://www.space.com/stargazing/meteor-showers/astronaut-captures-rare-red-sprite-from-iss-space-photo-of-the-day-for-dec-16-2026)
-- [Building blocks of life found in asteroid samples NASA returned to Earth: &#39;This may be the biggest discovery of the mission&#39;](https://www.space.com/astronomy/asteroids/building-blocks-of-life-found-in-asteroid-samples-nasa-returned-to-earth-this-may-be-the-biggest-discovery-of-the-mission)
-- [NASA&#39;s Roman Space Telescope could solve a mystery that the JWST couldn&#39;t: the universe&#39;s mysterious Little Red Dots](https://www.space.com/astronomy/james-webb-space-telescope/nasas-roman-space-telescope-could-solve-a-mystery-that-the-jwst-couldnt-the-universes-mysterious-little-red-dots)
-- [A dead NASA Mars orbiter could help find a &#39;holy grail&#39; in the search for Red Planet life](https://www.space.com/astronomy/mars/a-dead-nasa-mars-orbiter-could-help-find-a-holy-grail-in-the-search-for-red-planet-life)
+- [&#39;Star Trek&#39; head Alex Kurtzman to depart, as Skydance eyes HBO to develop new prestige Trek series](https://www.space.com/entertainment/space-movies-shows/star-trek-head-alex-kurtzman-to-depart-as-skydance-eyes-hbo-to-develop-new-prestige-trek-series)
+- [&#39;Rogue One&#39; at 10: Why didn&#39;t Lucasfilm learn more lessons from the &#39;Star Wars&#39; film that broke the mold?](https://www.space.com/entertainment/space-movies-shows/rogue-one-at-10-why-didnt-lucasfilm-learn-more-lessons-from-the-star-wars-film-that-broke-the-mold)
+- [On this day in space! Dec. 16, 1962: NASA launches Explorer 16 spacecraft to hunt micrometeoroids near Earth](https://www.space.com/space-exploration/on-this-day-in-space-december-16-2026)
+- [Good night, moon: Lunar gravity affects human sleep patterns, study suggests](https://www.space.com/astronomy/moon/good-night-moon-lunar-gravity-affects-human-sleep-patterns-study-suggests)
+- [A distant alien worlds could be &#39;faking&#39; signs of habitability, fooling scientists in the hunt for life](https://www.space.com/astronomy/exoplanets/a-distant-alien-worlds-could-be-faking-signs-of-habitability-fooling-scientists-in-the-hunt-for-life)
 <!-- BLOG-POST-LIST:END -->
 
 ---
