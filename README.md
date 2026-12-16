@@ -146,11 +146,11 @@ I'm a software developer passionate about designing and building applications wi
 ### 📕 Latest interesting Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [Astronomers discover &#39;chemically unique&#39; star that could help hunt for the building blocks of life](https://www.space.com/astronomy/exoplanets/astronomers-discover-chemically-unique-star-that-could-help-hunt-for-the-building-blocks-of-life)
+- [Astronaut captures rare red sprite from ISS | Space photo of the day for Dec. 16, 2026](https://www.space.com/stargazing/meteor-showers/astronaut-captures-rare-red-sprite-from-iss-space-photo-of-the-day-for-dec-16-2026)
+- [Building blocks of life found in asteroid samples NASA returned to Earth: &#39;This may be the biggest discovery of the mission&#39;](https://www.space.com/astronomy/asteroids/building-blocks-of-life-found-in-asteroid-samples-nasa-returned-to-earth-this-may-be-the-biggest-discovery-of-the-mission)
+- [NASA&#39;s Roman Space Telescope could solve a mystery that the JWST couldn&#39;t: the universe&#39;s mysterious Little Red Dots](https://www.space.com/astronomy/james-webb-space-telescope/nasas-roman-space-telescope-could-solve-a-mystery-that-the-jwst-couldnt-the-universes-mysterious-little-red-dots)
 - [A dead NASA Mars orbiter could help find a &#39;holy grail&#39; in the search for Red Planet life](https://www.space.com/astronomy/mars/a-dead-nasa-mars-orbiter-could-help-find-a-holy-grail-in-the-search-for-red-planet-life)
-- [&#39;Fallout&#39; season 3 teaser trailer shows off the series&#39; iconic giant robot, Liberty Prime &lpar;video&rpar;](https://www.space.com/entertainment/space-movies-shows/fallout-season-3-teaser-trailer-shows-off-the-series-iconic-giant-robot-liberty-prime-video)
-- [On this day in space! Dec. 15, 1612: An astronomer observes the Andromeda Galaxy with a telescope for the 1st time](https://www.space.com/space-exploration/on-this-day-in-space-december-15-2026)
-- [&#39;Avengers: Doomsday&#39;: What is Battleworld?](https://www.space.com/entertainment/space-movies-shows/avengers-doomsday-what-is-battleworld)
-- [NASA&#39;s next-generation Roman Space Telescope arrives at its orbital parking spot to start unveiling the cosmos](https://www.space.com/astronomy/nasas-next-generation-roman-space-telescope-arrives-at-its-orbital-parking-spot-to-start-unveiling-the-cosmos)
 <!-- BLOG-POST-LIST:END -->
 
 ---
