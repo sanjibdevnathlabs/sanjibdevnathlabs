@@ -134,11 +134,11 @@ I'm a software developer passionate about designing and building applications wi
 ### 📺 Latest Interesting YouTube Videos
 
 <!-- YOUTUBE:START -->
+- [OpenAI just crashed Anthropic&#39;s trillion-dollar party...](https://www.youtube.com/watch?v=kQf7sUyjQ_o)
+- [Network Engineer Career: Why I Quit After 1 Month](https://www.youtube.com/shorts/n-5pojx0cLU)
 - [Memory Safe Languages are NOT a Silver Bullet - Computerphile](https://www.youtube.com/shorts/5zKxTSua1Ag)
 - [Why &#39;Low Privilege&#39; Access is still Dangerous - Computerphile](https://www.youtube.com/shorts/aFuxCaSKZKo)
 - [SQL Injection... but for the WHOLE Server? - Computerphile](https://www.youtube.com/shorts/4PvhuZ7l758)
-- [Do You Know What AI Is Running in Your Company Right Now?](https://www.youtube.com/shorts/c0Q4TW7bVcY)
-- [How to sneak &#39;Illegal&#39; characters into Windows - Computerphile](https://www.youtube.com/shorts/-mv11Y4VGIU)
 <!-- YOUTUBE:END -->
 
 ---
