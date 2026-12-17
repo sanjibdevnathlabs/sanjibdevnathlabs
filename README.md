@@ -146,11 +146,11 @@ I'm a software developer passionate about designing and building applications wi
 ### 📕 Latest interesting Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [Satellites spot hidden wildfires in the Amazon | Space photo of the day for Dec. 17, 2026](https://www.space.com/astronomy/earth/satellites-spot-hidden-wildfires-in-the-amazon-space-photo-of-the-day-for-dec-17-2026)
+- [ULA starts preparing Atlas V rocket for new Starliner mission to the ISS](https://www.space.com/space-exploration/launches-spacecraft/ula-starts-preparing-atlas-v-rocket-for-new-starliner-mission-to-the-iss)
 - [This immersive star projector gets you closer to space — now 20% off in this Walmart deal just in time for the Holidays](https://www.space.com/stargazing/skywatching-kit/this-immersive-star-projector-gets-you-closer-to-space-now-20-percent-off-in-this-walmart-deal)
 - [Astronomers discover a first-of-its-kind stellar partnership between a &#39;dead star&#39; and a &#39;failed star&#39;](https://www.space.com/astronomy/stars/astronomers-discover-a-first-of-its-kind-stellar-partnership-between-a-dead-star-and-a-failed-star)
-- [SpaceX launches classified mission to orbit for the U.S. Space Force &lpar;photos&rpar;](https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-space-force-classified-ussf-491-mission)
-- [&#39;Star Trek&#39; head Alex Kurtzman to depart, as Skydance eyes HBO to develop new prestige Trek series](https://www.space.com/entertainment/space-movies-shows/star-trek-head-alex-kurtzman-to-depart-as-skydance-eyes-hbo-to-develop-new-prestige-trek-series)
-- [&#39;Rogue One&#39; at 10: Why didn&#39;t Lucasfilm learn more lessons from the &#39;Star Wars&#39; film that broke the mold?](https://www.space.com/entertainment/space-movies-shows/rogue-one-at-10-why-didnt-lucasfilm-learn-more-lessons-from-the-star-wars-film-that-broke-the-mold)
+- [SpaceX launches classified mission to orbit for the U.S. Space Force &lpar;video, photos&rpar;](https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-space-force-classified-ussf-491-mission)
 <!-- BLOG-POST-LIST:END -->
 
 ---
