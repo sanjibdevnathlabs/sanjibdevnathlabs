@@ -146,11 +146,11 @@ I'm a software developer passionate about designing and building applications wi
 ### 📕 Latest interesting Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [&#39;Dune: Part 3&#39; wraps up Denis Villeneuve&#39;s trilogy, but it was nearly directed by another famous filmmaker](https://www.space.com/entertainment/space-movies-shows/dune-part-3-wraps-up-denis-villeneuves-trilogy-but-it-was-nearly-directed-by-another-famous-filmmaker)
+- [This stunning sci-fi short about an alien and an astronaut will break your heart in just 11 minutes &lpar;video&rpar;](https://www.space.com/entertainment/space-movies-shows/this-stunning-sci-fi-short-about-an-alien-and-an-astronaut-will-break-your-heart-in-just-11-minutes-video)
+- [Powerful Ariane 6 rocket launching European weather satellite to orbit today: Watch it live](https://www.space.com/space-exploration/launches-spacecraft/arianespace-ariane-6-va272-launch-european-weather-satellite)
 - [Satellites spot hidden wildfires in the Amazon | Space photo of the day for Dec. 17, 2026](https://www.space.com/astronomy/earth/satellites-spot-hidden-wildfires-in-the-amazon-space-photo-of-the-day-for-dec-17-2026)
 - [ULA starts preparing Atlas V rocket for new Starliner mission to the ISS](https://www.space.com/space-exploration/launches-spacecraft/ula-starts-preparing-atlas-v-rocket-for-new-starliner-mission-to-the-iss)
-- [This immersive star projector gets you closer to space — now 20% off in this Walmart deal just in time for the Holidays](https://www.space.com/stargazing/skywatching-kit/this-immersive-star-projector-gets-you-closer-to-space-now-20-percent-off-in-this-walmart-deal)
-- [Astronomers discover a first-of-its-kind stellar partnership between a &#39;dead star&#39; and a &#39;failed star&#39;](https://www.space.com/astronomy/stars/astronomers-discover-a-first-of-its-kind-stellar-partnership-between-a-dead-star-and-a-failed-star)
-- [SpaceX launches classified mission to orbit for the U.S. Space Force &lpar;video, photos&rpar;](https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-space-force-classified-ussf-491-mission)
 <!-- BLOG-POST-LIST:END -->
 
 ---
