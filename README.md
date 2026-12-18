@@ -146,11 +146,11 @@ I'm a software developer passionate about designing and building applications wi
 ### 📕 Latest interesting Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [NASA targeting Jan. 19 for bounceback launch of Boeing&#39;s Starliner astronaut taxi](https://www.space.com/space-exploration/launches-spacecraft/nasa-targeting-jan-19-for-bounceback-launch-of-boeings-starliner-astronaut-taxi)
+- [On this day in space! Dec. 17, 2012: NASA&#39;s twin GRAIL spacecraft crash into the moon after running out of fuel](https://www.space.com/space-exploration/on-this-day-in-space-dec-17-2012-nasas-twin-grail-spacecraft-crash-into-the-moon-after-running-out-of-fuel)
 - [&#39;Dune: Part 3&#39; wraps up Denis Villeneuve&#39;s trilogy, but it was nearly directed by another famous filmmaker](https://www.space.com/entertainment/space-movies-shows/dune-part-3-wraps-up-denis-villeneuves-trilogy-but-it-was-nearly-directed-by-another-famous-filmmaker)
 - [This stunning sci-fi short about an alien and an astronaut will break your heart in just 11 minutes &lpar;video&rpar;](https://www.space.com/entertainment/space-movies-shows/this-stunning-sci-fi-short-about-an-alien-and-an-astronaut-will-break-your-heart-in-just-11-minutes-video)
 - [Powerful Ariane 6 rocket launching European weather satellite to orbit today: Watch it live](https://www.space.com/space-exploration/launches-spacecraft/arianespace-ariane-6-va272-launch-european-weather-satellite)
-- [Satellites spot hidden wildfires in the Amazon | Space photo of the day for Dec. 17, 2026](https://www.space.com/astronomy/earth/satellites-spot-hidden-wildfires-in-the-amazon-space-photo-of-the-day-for-dec-17-2026)
-- [ULA starts preparing Atlas V rocket for new Starliner mission to the ISS](https://www.space.com/space-exploration/launches-spacecraft/ula-starts-preparing-atlas-v-rocket-for-new-starliner-mission-to-the-iss)
 <!-- BLOG-POST-LIST:END -->
 
 ---
