@@ -146,11 +146,11 @@ I'm a software developer passionate about designing and building applications wi
 ### 📕 Latest interesting Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [&#39;Dune: Part Three&#39; vs &#39;Dune: Messiah&#39;: The 5 biggest changes between the movie and the book](https://www.space.com/entertainment/space-movies-shows/dune-part-three-vs-dune-messiah-the-5-biggest-changes-between-the-movie-and-the-book)
+- [On this day in space! Dec. 18, 1999: NASA launches Terra Earth-watching satellite on a 27-year mission to study our home planet from space](https://www.space.com/space-exploration/on-this-day-in-space-december-18-2026)
+- [NASA tests SkyFall Mars helicopters in wind tunnel ahead of daring midair deployment &lpar;video&rpar;](https://www.space.com/technology/aerospace/nasa-tests-skyfall-mars-helicopters-in-wind-tunnel-ahead-of-daring-midair-deployment-video)
+- [What time will SpaceX launch Starship Flight 16 on double landing test on Dec. 20? &lpar;Full mission timeline&rpar;](https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-launch-double-landing-test-what-time-full-timeline)
 - [The Star of Bethlehem may not have been a star at all  — or any other cosmic object](https://www.space.com/astronomy/stars/the-star-of-bethlehem-may-not-have-been-a-star-at-all-or-any-other-cosmic-object)
-- [The James Webb Space Telescope is finally leading astronomers to the universe&#39;s first stars](https://www.space.com/astronomy/james-webb-space-telescope/the-james-webb-space-telescope-is-finally-leading-astronomers-to-the-universes-first-stars)
-- [A precursor to the building blocks of life has turned up in the atmosphere of Saturn&#39;s moon Titan](https://www.space.com/astronomy/saturn/a-precursor-to-the-building-blocks-of-life-has-turned-up-in-the-atmosphere-of-saturns-moon-titan)
-- [Want to see more of the night sky? Try this counterintuitive stargazing trick](https://www.space.com/stargazing/want-to-see-more-of-the-night-sky-try-this-counterintuitive-stargazing-trick)
-- [Our favorite last-minute Christmas gifts for space fans 2026](https://www.space.com/entertainment/space-movies-shows/our-favorite-last-minute-christmas-gifts-for-space-fans-2026)
 <!-- BLOG-POST-LIST:END -->
 
 ---
