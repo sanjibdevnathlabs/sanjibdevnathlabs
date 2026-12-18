@@ -146,11 +146,11 @@ I'm a software developer passionate about designing and building applications wi
 ### 📕 Latest interesting Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [Incoming coronal mass ejection could spark northern lights across parts of the US this weekend — here&#39;s when to look](https://www.space.com/stargazing/auroras/incoming-coronal-mass-ejection-could-spark-northern-lights-across-parts-of-the-us-this-weekend-heres-when-to-look)
+- [Mystery radio signal from nearby star could be coming from a hidden planet](https://www.space.com/astronomy/exoplanets/mystery-radio-signal-from-nearby-star-could-be-coming-from-a-hidden-planet)
+- [December&#39;s full moon is the biggest of 2026 — but will you notice the difference?](https://www.space.com/stargazing/decembers-full-moon-is-the-biggest-of-2026-but-will-you-notice-the-difference)
 - [NASA targeting Jan. 19 for bounceback launch of Boeing&#39;s Starliner astronaut taxi](https://www.space.com/space-exploration/launches-spacecraft/nasa-targeting-jan-19-for-bounceback-launch-of-boeings-starliner-astronaut-taxi)
 - [On this day in space! Dec. 17, 2012: NASA&#39;s twin GRAIL spacecraft crash into the moon after running out of fuel](https://www.space.com/space-exploration/on-this-day-in-space-dec-17-2012-nasas-twin-grail-spacecraft-crash-into-the-moon-after-running-out-of-fuel)
-- [&#39;Dune: Part 3&#39; wraps up Denis Villeneuve&#39;s trilogy, but it was nearly directed by another famous filmmaker](https://www.space.com/entertainment/space-movies-shows/dune-part-3-wraps-up-denis-villeneuves-trilogy-but-it-was-nearly-directed-by-another-famous-filmmaker)
-- [This stunning sci-fi short about an alien and an astronaut will break your heart in just 11 minutes &lpar;video&rpar;](https://www.space.com/entertainment/space-movies-shows/this-stunning-sci-fi-short-about-an-alien-and-an-astronaut-will-break-your-heart-in-just-11-minutes-video)
-- [Powerful Ariane 6 rocket launching European weather satellite to orbit today: Watch it live](https://www.space.com/space-exploration/launches-spacecraft/arianespace-ariane-6-va272-launch-european-weather-satellite)
 <!-- BLOG-POST-LIST:END -->
 
 ---
