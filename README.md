@@ -146,11 +146,11 @@ I'm a software developer passionate about designing and building applications wi
 ### 📕 Latest interesting Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
-- [Incoming coronal mass ejection could spark northern lights across parts of the US this weekend — here&#39;s when to look](https://www.space.com/stargazing/auroras/incoming-coronal-mass-ejection-could-spark-northern-lights-across-parts-of-the-us-this-weekend-heres-when-to-look)
-- [Mystery radio signal from nearby star could be coming from a hidden planet](https://www.space.com/astronomy/exoplanets/mystery-radio-signal-from-nearby-star-could-be-coming-from-a-hidden-planet)
-- [December&#39;s full moon is the biggest of 2026 — but will you notice the difference?](https://www.space.com/stargazing/decembers-full-moon-is-the-biggest-of-2026-but-will-you-notice-the-difference)
-- [NASA targeting Jan. 19 for bounceback launch of Boeing&#39;s Starliner astronaut taxi](https://www.space.com/space-exploration/launches-spacecraft/nasa-targeting-jan-19-for-bounceback-launch-of-boeings-starliner-astronaut-taxi)
-- [On this day in space! Dec. 17, 2012: NASA&#39;s twin GRAIL spacecraft crash into the moon after running out of fuel](https://www.space.com/space-exploration/on-this-day-in-space-dec-17-2012-nasas-twin-grail-spacecraft-crash-into-the-moon-after-running-out-of-fuel)
+- [The Star of Bethlehem may not have been a star at all  — or any other cosmic object](https://www.space.com/astronomy/stars/the-star-of-bethlehem-may-not-have-been-a-star-at-all-or-any-other-cosmic-object)
+- [The James Webb Space Telescope is finally leading astronomers to the universe&#39;s first stars](https://www.space.com/astronomy/james-webb-space-telescope/the-james-webb-space-telescope-is-finally-leading-astronomers-to-the-universes-first-stars)
+- [A precursor to the building blocks of life has turned up in the atmosphere of Saturn&#39;s moon Titan](https://www.space.com/astronomy/saturn/a-precursor-to-the-building-blocks-of-life-has-turned-up-in-the-atmosphere-of-saturns-moon-titan)
+- [Want to see more of the night sky? Try this counterintuitive stargazing trick](https://www.space.com/stargazing/want-to-see-more-of-the-night-sky-try-this-counterintuitive-stargazing-trick)
+- [Our favorite last-minute Christmas gifts for space fans 2026](https://www.space.com/entertainment/space-movies-shows/our-favorite-last-minute-christmas-gifts-for-space-fans-2026)
 <!-- BLOG-POST-LIST:END -->
 
 ---
