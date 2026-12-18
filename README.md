@@ -134,11 +134,11 @@ I'm a software developer passionate about designing and building applications wi
 ### 📺 Latest Interesting YouTube Videos
 
 <!-- YOUTUBE:START -->
+- [Computers have 11 years left to learn how to count...](https://www.youtube.com/watch?v=I0wufgGa6VI)
+- [Give all your photos to AI……](https://www.youtube.com/shorts/kTzxI8d_vQ0)
+- [ROOT ACCESS IN SECONDS? 😱 - Computerphile](https://www.youtube.com/shorts/EHzi9AIwm7I)
+- [Root Access in One Second: Linux Dirty Wrap - Computerphile](https://www.youtube.com/watch?v=GjPUCgL7YdA)
 - [The &quot;Perfect Engineer&quot; Paradox - Computerphile](https://www.youtube.com/shorts/ktygDFEXmF0)
-- [The &quot;Heisen-bug&quot; Mystery - Computerphile](https://www.youtube.com/shorts/n5QVWukzzMM)
-- [Jensen&#39;s worst month just got even worse...](https://www.youtube.com/watch?v=gDui2Yjezmo)
-- [Why Distributed Systems Crash Under Load &lpar;The Microsoft Bug&rpar; - Computerphile](https://www.youtube.com/watch?v=ePvpdsQUFqQ)
-- [OpenAI just crashed Anthropic&#39;s trillion-dollar party...](https://www.youtube.com/watch?v=kQf7sUyjQ_o)
 <!-- YOUTUBE:END -->
 
 ---
