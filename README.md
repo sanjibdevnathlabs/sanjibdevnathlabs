@@ -146,11 +146,11 @@ I'm a software developer passionate about designing and building applications wi
 ### 📕 Latest interesting Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [SpaceX stacks Starship megarocket ahead of Flight 16 double-catch mission &lpar;photos&rpar;](https://www.space.com/space-exploration/launches-spacecraft/spacex-stacks-starship-megarocket-ahead-of-flight-16-double-catch-mission-photos)
+- [SpaceX Starship Flight 16 live updates: Starship prepares for Sunday launch, double-landing try](https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-19-2026-starship-launch-double-landing-attempt)
 - [SpaceX launches 24 Amazon internet satellites to orbit from Florida &lpar;video, photos&rpar;](https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-amazon-leo-internet-satellites-lf-4-launch)
 - [Will we ever be able to accurately predict the northern lights?](https://www.space.com/stargazing/auroras/will-we-ever-be-able-to-accurately-predict-the-northern-lights)
 - [SpaceX launching Starship megarocket&#39;s Flight 16 on Dec. 20: Watch it live](https://www.space.com/space-exploration/launches-spacecraft/spacex-launching-starship-megarockets-flight-16-on-dec-20-watch-it-live)
-- [Doomsday is here! 5 sci-fi movies where the world actually does end](https://www.space.com/entertainment/space-movies-shows/doomsday-is-here-5-sci-fi-movies-where-the-world-actually-does-end)
-- [&#39;Dune: Part Three&#39; vs &#39;Dune: Messiah&#39;: The 5 biggest changes between the movie and the book](https://www.space.com/entertainment/space-movies-shows/dune-part-three-vs-dune-messiah-the-5-biggest-changes-between-the-movie-and-the-book)
 <!-- BLOG-POST-LIST:END -->
 
 ---
