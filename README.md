@@ -134,11 +134,11 @@ I'm a software developer passionate about designing and building applications wi
 ### 📺 Latest Interesting YouTube Videos
 
 <!-- YOUTUBE:START -->
+- [obey the 3-2-1 method](https://www.youtube.com/shorts/Qh8CQsbSRro)
 - [Computers have 11 years left to learn how to count...](https://www.youtube.com/watch?v=I0wufgGa6VI)
 - [Give all your photos to AI……](https://www.youtube.com/shorts/kTzxI8d_vQ0)
 - [ROOT ACCESS IN SECONDS? 😱 - Computerphile](https://www.youtube.com/shorts/EHzi9AIwm7I)
 - [Root Access in One Second: Linux Dirty Wrap - Computerphile](https://www.youtube.com/watch?v=GjPUCgL7YdA)
-- [The &quot;Perfect Engineer&quot; Paradox - Computerphile](https://www.youtube.com/shorts/ktygDFEXmF0)
 <!-- YOUTUBE:END -->
 
 ---
