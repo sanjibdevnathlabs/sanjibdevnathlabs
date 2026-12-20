@@ -136,9 +136,9 @@ I'm a software developer passionate about designing and building applications wi
 <!-- YOUTUBE:START -->
 - [Computers have 11 years left to learn how to count...](https://www.youtube.com/watch?v=I0wufgGa6VI)
 - [Give all your photos to AI……](https://www.youtube.com/shorts/kTzxI8d_vQ0)
-- [Jensen&#39;s worst month just got even worse...](https://www.youtube.com/watch?v=gDui2Yjezmo)
-- [OpenAI just crashed Anthropic&#39;s trillion-dollar party...](https://www.youtube.com/watch?v=kQf7sUyjQ_o)
-- [Do You Know What AI Is Running in Your Company Right Now?](https://www.youtube.com/shorts/c0Q4TW7bVcY)
+- [ROOT ACCESS IN SECONDS? 😱 - Computerphile](https://www.youtube.com/shorts/EHzi9AIwm7I)
+- [Root Access in One Second: Linux Dirty Wrap - Computerphile](https://www.youtube.com/watch?v=GjPUCgL7YdA)
+- [The &quot;Perfect Engineer&quot; Paradox - Computerphile](https://www.youtube.com/shorts/ktygDFEXmF0)
 <!-- YOUTUBE:END -->
 
 ---
