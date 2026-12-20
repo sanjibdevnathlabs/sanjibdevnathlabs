@@ -146,11 +146,11 @@ I'm a software developer passionate about designing and building applications wi
 ### 📕 Latest interesting Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [Abort! SpaceX scrubs Starship Flight 16 launch due to pad fuel leak &lpar;video&rpar;](https://www.space.com/space-exploration/launches-spacecraft/spacex-aborts-starship-flight-16-launch-due-to-pad-fuel-leak-video)
 - [On this day in space! Dec. 20, 1904: Mount Wilson Observatory is founded in to observe the stars from Southern California](https://www.space.com/space-exploration/on-this-day-in-space-december-20-2026)
 - [After &#39;Avengers: Doomsday&#39;, Dr Doom is right — It really is time for Marvel&#39;s multiverse to die](https://www.space.com/entertainment/space-movies-shows/after-avengers-doomsday-dr-doom-is-right-it-really-is-time-for-marvels-multiverse-to-die)
 - [Don&#39;t miss the Ursid meteor shower peak overnight on Dec. 21-22! Here&#39;s what to expect](https://www.space.com/stargazing/meteor-showers/dont-miss-the-ursid-meteor-shower-peak-overnight-on-dec-21-22-heres-what-to-expect)
 - [SpaceX fuels up Starship Super Heavy booster ahead of 1st-ever Florida launch &lpar;photos&rpar;](https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-super-heavy-fueling-test-first-florida-launch)
-- [SpaceX stacks Starship megarocket ahead of Flight 16 double-catch mission &lpar;photos&rpar;](https://www.space.com/space-exploration/launches-spacecraft/spacex-stacks-starship-megarocket-ahead-of-flight-16-double-catch-mission-photos)
 <!-- BLOG-POST-LIST:END -->
 
 ---
