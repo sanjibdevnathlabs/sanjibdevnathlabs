@@ -134,11 +134,11 @@ I'm a software developer passionate about designing and building applications wi
 ### 📺 Latest Interesting YouTube Videos
 
 <!-- YOUTUBE:START -->
+- [Did Anthropic just kill Rust?](https://www.youtube.com/watch?v=04MpTEsSTHE)
 - [Google can see your photos.....](https://www.youtube.com/shorts/mnYWmnK8_Q8)
 - [Lecture 3: Hash Functions](https://www.youtube.com/watch?v=oaBAOJ3BLcw)
 - [Lecture 5: Consensus 101](https://www.youtube.com/watch?v=HIm64DPyD2M)
 - [Lectures 14 and 15: Programmability in Ethereum](https://www.youtube.com/watch?v=CHKVgyfVuO8)
-- [Lecture 13&#39;: BitVM and Bitcoin Rollups](https://www.youtube.com/watch?v=fW3ZikZpGoQ)
 <!-- YOUTUBE:END -->
 
 ---
