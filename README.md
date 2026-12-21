@@ -146,11 +146,11 @@ I'm a software developer passionate about designing and building applications wi
 ### 📕 Latest interesting Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
-- [Abort! SpaceX scrubs Starship Flight 16 launch due to pad fuel leak &lpar;video&rpar;](https://www.space.com/space-exploration/launches-spacecraft/spacex-aborts-starship-flight-16-launch-due-to-pad-fuel-leak-video)
-- [On this day in space! Dec. 20, 1904: Mount Wilson Observatory is founded in to observe the stars from Southern California](https://www.space.com/space-exploration/on-this-day-in-space-december-20-2026)
-- [After &#39;Avengers: Doomsday&#39;, Dr Doom is right — It really is time for Marvel&#39;s multiverse to die](https://www.space.com/entertainment/space-movies-shows/after-avengers-doomsday-dr-doom-is-right-it-really-is-time-for-marvels-multiverse-to-die)
-- [Don&#39;t miss the Ursid meteor shower peak overnight on Dec. 21-22! Here&#39;s what to expect](https://www.space.com/stargazing/meteor-showers/dont-miss-the-ursid-meteor-shower-peak-overnight-on-dec-21-22-heres-what-to-expect)
-- [SpaceX fuels up Starship Super Heavy booster ahead of 1st-ever Florida launch &lpar;photos&rpar;](https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-super-heavy-fueling-test-first-florida-launch)
+- [Brace yourself for two trippy new &#39;Neuromancer&#39; teaser trailers &lpar;video&rpar;](https://www.space.com/entertainment/space-movies-shows/brace-yourself-for-two-trippy-new-neuromancer-teaser-trailers-video)
+- [What&#39;s the real story behind the infamous &#39;Face on Mars&#39;?](https://www.space.com/astronomy/mars/whats-the-real-story-behind-the-infamous-face-on-mars)
+- [Hubble watches a star explode | Space photo of the day for Dec. 21, 2026](https://www.space.com/astronomy/hubble-space-telescope/hubble-watches-a-star-explode-space-photo-of-the-day-for-dec-21-2026)
+- [Watch the 1st epic trailer for &#39;Einstein&#39;s Incredible Universe&#39; &lpar;exclusive&rpar;](https://www.space.com/entertainment/space-movies-shows/watch-the-1st-epic-trailer-for-einsteins-incredible-universe-exclusive)
+- [Will 2027 be the year that the in-space economy finally takes off?](https://www.space.com/space-exploration/private-spaceflight/will-2027-be-the-year-that-the-in-space-economy-finally-takes-off)
 <!-- BLOG-POST-LIST:END -->
 
 ---
