@@ -146,11 +146,11 @@ I'm a software developer passionate about designing and building applications wi
 ### 📕 Latest interesting Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [NASA working to fix faulty cooling unit on the International Space Station](https://www.space.com/space-exploration/international-space-station/nasa-working-to-fix-faulty-cooling-unit-on-the-international-space-station)
 - [SpaceX launches Starship Flight 16 megarocket, catches giant booster in double landing attempt &lpar;video&rpar;](https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-super-heavy-catch-starlink-satellites)
 - [&#39;Aliens&#39; and &#39;The Terminator&#39; actor Lance Henriksen has died at 86](https://www.space.com/entertainment/space-movies-shows/aliens-and-the-terminator-actor-lance-henriksen-has-died-at-86)
 - [On this day in space! Dec. 21, 1968: NASA launches Apollo 8 astronauts to the moon in historic first crewed lunar flight](https://www.space.com/space-exploration/on-this-day-in-space-december-21-2026)
 - [Brace yourself for two trippy new &#39;Neuromancer&#39; teaser trailers &lpar;video&rpar;](https://www.space.com/entertainment/space-movies-shows/brace-yourself-for-two-trippy-new-neuromancer-teaser-trailers-video)
-- [What&#39;s the real story behind the infamous &#39;Face on Mars&#39;?](https://www.space.com/astronomy/mars/whats-the-real-story-behind-the-infamous-face-on-mars)
 <!-- BLOG-POST-LIST:END -->
 
 ---
