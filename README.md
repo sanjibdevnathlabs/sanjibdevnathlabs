@@ -146,11 +146,11 @@ I'm a software developer passionate about designing and building applications wi
 ### 📕 Latest interesting Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [&#39;Dune: Part Three&#39; confirms it: Denis Villeneuve&#39;s trilogy really is the &#39;Star Wars&#39; of our times](https://www.space.com/entertainment/space-movies-shows/dune-part-three-seals-it-denis-villeneuves-trilogy-really-is-the-star-wars-of-our-times)
+- [NASA looks to legendary Apollo director Gene Kranz for advice on Moon Base command and control](https://www.space.com/space-exploration/artemis/nasa-looks-to-legendary-apollo-director-gene-kranz-for-advice-on-moon-base-command-and-control)
+- [On this day in space! Dec. 22, 1966: The experimental HL-10 Lifting Body aircaft takes flight for the 1st time to test reentry vehicle concepts](https://www.space.com/space-exploration/on-this-day-in-space-december-22-2026)
 - [Let&#39;s take a &#39;marvel-ous&#39; journey across multiverse science for &#39;Avengers: Doomsday&#39;](https://www.space.com/astronomy/dark-universe/lets-take-a-marvel-ous-journey-across-multiverse-science-for-avengers-doomsday)
 - [&#39;Spaceballs: The New One&#39; mocks &#39;Avengers: Doomsday&#39; and Infinity Vision with latest trailer &lpar;video&rpar;](https://www.space.com/entertainment/space-movies-shows/spaceballs-the-new-one-mocks-avengers-doomsday-and-infinity-vision-with-latest-trailer-video)
-- [Goodbye, Terra! NASA satellite takes final look at Earth before powering off forever | Space photo of the day for Dec. 22, 2026](https://www.space.com/astronomy/earth/goodbye-terra-nasa-satellite-takes-final-look-at-earth-before-powering-off-forever-space-photo-of-the-day-for-dec-22-2026)
-- [Astronauts move SpaceX Crew Dragon capsule at ISS to make room for Boeing&#39;s Starliner &lpar;video&rpar;](https://www.space.com/space-exploration/international-space-station/astronauts-move-spacex-crew-dragon-capsule-at-iss-to-make-room-for-boeings-starliner-video)
-- [This newly discovered ancient star is a mysterious Christmas present for astronomers](https://www.space.com/astronomy/stars/this-newly-discovered-ancient-star-is-a-mysterious-christmas-present-for-astronomers)
 <!-- BLOG-POST-LIST:END -->
 
 ---
