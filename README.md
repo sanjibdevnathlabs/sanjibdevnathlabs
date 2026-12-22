@@ -146,11 +146,11 @@ I'm a software developer passionate about designing and building applications wi
 ### 📕 Latest interesting Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [SpaceX launches Starship Flight 16 megarocket, catches giant booster in double landing attempt &lpar;video&rpar;](https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-super-heavy-catch-starlink-satellites)
+- [&#39;Aliens&#39; and &#39;The Terminator&#39; actor Lance Henriksen has died at 86](https://www.space.com/entertainment/space-movies-shows/aliens-and-the-terminator-actor-lance-henriksen-has-died-at-86)
+- [On this day in space! Dec. 21, 1968: NASA launches Apollo 8 astronauts to the moon in historic first crewed lunar flight](https://www.space.com/space-exploration/on-this-day-in-space-december-21-2026)
 - [Brace yourself for two trippy new &#39;Neuromancer&#39; teaser trailers &lpar;video&rpar;](https://www.space.com/entertainment/space-movies-shows/brace-yourself-for-two-trippy-new-neuromancer-teaser-trailers-video)
 - [What&#39;s the real story behind the infamous &#39;Face on Mars&#39;?](https://www.space.com/astronomy/mars/whats-the-real-story-behind-the-infamous-face-on-mars)
-- [Hubble watches a star explode | Space photo of the day for Dec. 21, 2026](https://www.space.com/astronomy/hubble-space-telescope/hubble-watches-a-star-explode-space-photo-of-the-day-for-dec-21-2026)
-- [Watch the 1st epic trailer for &#39;Einstein&#39;s Incredible Universe&#39; &lpar;exclusive&rpar;](https://www.space.com/entertainment/space-movies-shows/watch-the-1st-epic-trailer-for-einsteins-incredible-universe-exclusive)
-- [Will 2027 be the year that the in-space economy finally takes off?](https://www.space.com/space-exploration/private-spaceflight/will-2027-be-the-year-that-the-in-space-economy-finally-takes-off)
 <!-- BLOG-POST-LIST:END -->
 
 ---
