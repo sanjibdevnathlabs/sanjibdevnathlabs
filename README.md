@@ -134,11 +134,11 @@ I'm a software developer passionate about designing and building applications wi
 ### 📺 Latest Interesting YouTube Videos
 
 <!-- YOUTUBE:START -->
+- [AIOps Explained in 7 Minutes](https://www.youtube.com/watch?v=D2Vxjk-8w7A)
+- [Compare and Swap Operation - Computerphile](https://www.youtube.com/watch?v=EDdq_dva6Mo)
 - [The Microsoft &quot;Whoopsie&quot; - Computerphile](https://www.youtube.com/shorts/KnqFNr87ceo)
 - [Did Anthropic just kill Rust?](https://www.youtube.com/watch?v=04MpTEsSTHE)
 - [Google can see your photos.....](https://www.youtube.com/shorts/mnYWmnK8_Q8)
-- [Lecture 3: Hash Functions](https://www.youtube.com/watch?v=oaBAOJ3BLcw)
-- [Lecture 5: Consensus 101](https://www.youtube.com/watch?v=HIm64DPyD2M)
 <!-- YOUTUBE:END -->
 
 ---
