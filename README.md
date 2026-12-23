@@ -146,11 +146,11 @@ I'm a software developer passionate about designing and building applications wi
 ### 📕 Latest interesting Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [&#39;Avengers: Doomsday&#39; mid-credits and post-credits scenes explained](https://www.space.com/entertainment/space-movies-shows/avengers-doomsday-mid-credits-and-post-credits-scenes-explained)
+- [NASA&#39;s X-59 jet makes its 50th flight | Space photo of the day for Dec. 23, 2026](https://www.space.com/astronomy/earth/nasas-x-59-jet-makes-its-50th-flight-space-photo-of-the-day-for-dec-23-2026)
 - [5,253 days! NASA&#39;s Curiosity rover is now the longest-serving rover on Mars — and it&#39;s not done yet](https://www.space.com/astronomy/mars/5-253-days-nasas-curiosity-rover-is-now-the-longest-serving-rover-on-mars-and-its-not-done-yet)
 - [100 new gravitational wave signals rang across the universe whispering the secrets of black holes](https://www.space.com/astronomy/black-holes/100-new-gravitational-wave-signals-rang-across-the-universe-whispering-the-secrets-of-black-holes)
 - [On this day in space! Dec. 23, 1672: The 2nd largest moon of Saturn, Rhea, is discovered by Italian astronomer Giovanni Cassini](https://www.space.com/space-exploration/on-this-day-in-space-december-23-2026)
-- [Watch the biggest full moon of the year today with this free supermoon livestream](https://www.space.com/stargazing/watch-the-biggest-full-moon-of-the-year-today-with-this-free-supermoon-livestream)
-- [Christmas Eve supermoon: The closest full moon since 2018 rises tonight! Here&#39;s what to expect](https://www.space.com/stargazing/christmas-eve-supermoon-the-closest-full-moon-since-2018-rises-tonight-heres-what-to-expect)
 <!-- BLOG-POST-LIST:END -->
 
 ---
