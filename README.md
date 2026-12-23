@@ -134,11 +134,11 @@ I'm a software developer passionate about designing and building applications wi
 ### 📺 Latest Interesting YouTube Videos
 
 <!-- YOUTUBE:START -->
+- [hacking + Christmas](https://www.youtube.com/shorts/42oRA9ubKZs)
 - [Anthropic&#39;s best model now comes with a very long naughty list...](https://www.youtube.com/watch?v=aPqG5OIbiJo)
-- [Give Me 7 Minutes and I&#39;ll Explain AIOps](https://www.youtube.com/watch?v=D2Vxjk-8w7A)
+- [Give Me 8 Minutes and I&#39;ll Explain AIOps](https://www.youtube.com/watch?v=D2Vxjk-8w7A)
 - [Compare and Swap Operation - Computerphile](https://www.youtube.com/watch?v=EDdq_dva6Mo)
 - [The Microsoft &quot;Whoopsie&quot; - Computerphile](https://www.youtube.com/shorts/KnqFNr87ceo)
-- [Did Anthropic just kill Rust?](https://www.youtube.com/watch?v=04MpTEsSTHE)
 <!-- YOUTUBE:END -->
 
 ---
