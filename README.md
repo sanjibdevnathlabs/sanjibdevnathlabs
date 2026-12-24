@@ -146,11 +146,11 @@ I'm a software developer passionate about designing and building applications wi
 ### 📕 Latest interesting Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
-- [&#39;Avengers: Doomsday&#39; mid-credits and post-credits scenes explained](https://www.space.com/entertainment/space-movies-shows/avengers-doomsday-mid-credits-and-post-credits-scenes-explained)
-- [NASA&#39;s X-59 jet makes its 50th flight | Space photo of the day for Dec. 23, 2026](https://www.space.com/astronomy/earth/nasas-x-59-jet-makes-its-50th-flight-space-photo-of-the-day-for-dec-23-2026)
-- [5,253 days! NASA&#39;s Curiosity rover is now the longest-serving rover on Mars — and it&#39;s not done yet](https://www.space.com/astronomy/mars/5-253-days-nasas-curiosity-rover-is-now-the-longest-serving-rover-on-mars-and-its-not-done-yet)
-- [100 new gravitational wave signals rang across the universe whispering the secrets of black holes](https://www.space.com/astronomy/black-holes/100-new-gravitational-wave-signals-rang-across-the-universe-whispering-the-secrets-of-black-holes)
-- [On this day in space! Dec. 23, 1672: The 2nd largest moon of Saturn, Rhea, is discovered by Italian astronomer Giovanni Cassini](https://www.space.com/space-exploration/on-this-day-in-space-december-23-2026)
+- [My favorite &#39;Christmas Star&#39; is back, but why is it flashing red and blue?](https://www.space.com/stargazing/my-favorite-christmas-star-is-back-but-why-is-it-flashing-red-and-blue)
+- [Earth glows like Christmas lights | Space photo of the day for Dec. 24, 2026](https://www.space.com/astronomy/earth/earth-glows-like-christmas-lights-space-photo-of-the-day-for-dec-24-2026)
+- [Emmy-winning puppeteer John Tartaglia on filming at the Kennedy Space Center for &#39;Fraggle Rock: A Holiday Gift&#39; &lpar;video&rpar;](https://www.space.com/entertainment/space-movies-shows/emmy-winning-puppeteer-john-tartaglia-on-filming-at-the-kennedy-space-center-for-fraggle-rock-a-holiday-gift-video)
+- [On this day in space! Dec. 24, 1978: The Soviet Union&#39;s Venera 11 lands on Venus but took no pictures](https://www.space.com/space-exploration/on-this-day-in-space-december-24-2026)
+- [6 skywatching highlights that made 2026 unforgettable](https://www.space.com/stargazing/6-skywatching-highlights-that-made-2026-unforgettable)
 <!-- BLOG-POST-LIST:END -->
 
 ---
