@@ -146,11 +146,11 @@ I'm a software developer passionate about designing and building applications wi
 ### 📕 Latest interesting Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [Astronauts on Christmas Eve spacewalk begin ISS cooling system fix but are thwarted by stuck fluid line](https://www.space.com/space-exploration/international-space-station/astronauts-on-christmas-eve-spacewalk-begin-iss-cooling-system-fix-but-are-thwarted-by-stuck-fluid-line)
+- [&#39;A historic decision&#39;: Europe pushing for greater autonomy in space, less reliance on the US](https://www.space.com/space-exploration/a-historic-decision-europe-pushing-for-greater-autonomy-in-space-less-reliance-on-the-us)
+- [&#39;What we&#39;re doing is truly revolutionary&#39;: Air-breathing, low-orbiting satellites could help solve space&#39;s sustainability crisis](https://www.space.com/space-exploration/satellites/what-were-doing-is-truly-revolutionary-air-breathing-low-orbiting-satellites-could-help-solve-spaces-sustainability-crisis)
 - [My favorite &#39;Christmas Star&#39; is back, but why is it flashing red and blue?](https://www.space.com/stargazing/my-favorite-christmas-star-is-back-but-why-is-it-flashing-red-and-blue)
 - [Earth glows like Christmas lights | Space photo of the day for Dec. 24, 2026](https://www.space.com/astronomy/earth/earth-glows-like-christmas-lights-space-photo-of-the-day-for-dec-24-2026)
-- [Emmy-winning puppeteer John Tartaglia on filming at the Kennedy Space Center for &#39;Fraggle Rock: A Holiday Gift&#39; &lpar;video&rpar;](https://www.space.com/entertainment/space-movies-shows/emmy-winning-puppeteer-john-tartaglia-on-filming-at-the-kennedy-space-center-for-fraggle-rock-a-holiday-gift-video)
-- [On this day in space! Dec. 24, 1978: The Soviet Union&#39;s Venera 11 lands on Venus but took no pictures](https://www.space.com/space-exploration/on-this-day-in-space-december-24-2026)
-- [6 skywatching highlights that made 2026 unforgettable](https://www.space.com/stargazing/6-skywatching-highlights-that-made-2026-unforgettable)
 <!-- BLOG-POST-LIST:END -->
 
 ---
