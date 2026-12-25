@@ -146,11 +146,11 @@ I'm a software developer passionate about designing and building applications wi
 ### 📕 Latest interesting Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [On this day in space! Dec. 25, 2004: Cassini spacecraft at Saturn deploys Huygens probe to land on Titan](https://www.space.com/space-exploration/on-this-day-in-space-december-25-2026)
+- [Explore the Christmas night sky: From a celestial cross to a heavenly manger](https://www.space.com/stargazing/explore-the-christmas-night-sky-from-a-celestial-cross-to-a-heavenly-manger)
+- [Astronauts beam Christmas cheer to the people of Earth: &#39;I&#39;ve spent Christmas away a lot before, but never away from the planet&#39; &lpar;video&rpar;](https://www.space.com/space-exploration/international-space-station/astronauts-beam-christmas-cheer-to-the-people-of-earth-ive-spent-christmas-away-a-lot-before-but-never-away-from-the-planet-video)
+- [5 years of the James Webb Space Telescope! See 5 cosmic gifts NASA&#39;s flagship space telescope has given astronomers](https://www.space.com/astronomy/james-webb-space-telescope/5-years-of-the-james-webb-space-telescope-see-5-cosmic-gifts-nasas-flagship-space-telescope-has-given-astronomers)
 - [Astronauts on Christmas Eve spacewalk begin ISS cooling system fix but are thwarted by stuck fluid line](https://www.space.com/space-exploration/international-space-station/astronauts-on-christmas-eve-spacewalk-begin-iss-cooling-system-fix-but-are-thwarted-by-stuck-fluid-line)
-- [&#39;A historic decision&#39;: Europe pushing for greater autonomy in space, less reliance on the US](https://www.space.com/space-exploration/a-historic-decision-europe-pushing-for-greater-autonomy-in-space-less-reliance-on-the-us)
-- [&#39;What we&#39;re doing is truly revolutionary&#39;: Air-breathing, low-orbiting satellites could help solve space&#39;s sustainability crisis](https://www.space.com/space-exploration/satellites/what-were-doing-is-truly-revolutionary-air-breathing-low-orbiting-satellites-could-help-solve-spaces-sustainability-crisis)
-- [My favorite &#39;Christmas Star&#39; is back, but why is it flashing red and blue?](https://www.space.com/stargazing/my-favorite-christmas-star-is-back-but-why-is-it-flashing-red-and-blue)
-- [Earth glows like Christmas lights | Space photo of the day for Dec. 24, 2026](https://www.space.com/astronomy/earth/earth-glows-like-christmas-lights-space-photo-of-the-day-for-dec-24-2026)
 <!-- BLOG-POST-LIST:END -->
 
 ---
