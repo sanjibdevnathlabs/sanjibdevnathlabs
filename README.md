@@ -148,7 +148,7 @@ I'm a software developer passionate about designing and building applications wi
 <!-- BLOG-POST-LIST:START -->
 - [On this day in space! Dec. 27, 1984: Scientists discovery infamous Mars meteorite Allan Hills 84001 in Antarctica](https://www.space.com/space-exploration/on-this-day-in-space-december-27-2026)
 - [Our 6 favorite astrophotos of 2026, captured by you](https://www.space.com/stargazing/astrophotography/our-6-favorite-astrophotos-of-2026-captured-by-you)
-- [Watch 2 astronauts take a year-end spacewalk to repair vital ISS cooling system today](https://www.space.com/space-exploration/international-space-station/watch-2-astronauts-take-a-year-end-spacewalk-to-repair-vital-iss-cooling-system-today)
+- [Astronauts remove and replace failed coolant pump module on ISS spacewalk](https://www.space.com/space-exploration/international-space-station/watch-2-astronauts-take-a-year-end-spacewalk-to-repair-vital-iss-cooling-system-today)
 - [On this day in space! Dec. 26, 1974: The Soviet Union launches the Salyut 4 space station into orbit](https://www.space.com/space-exploration/on-this-day-in-space-december-26-2026)
 - [January full moon 2027: When, where and how to see the Wolf Moon](https://www.space.com/stargazing/january-full-moon-2027-when-where-and-how-to-see-the-wolf-moon)
 <!-- BLOG-POST-LIST:END -->
