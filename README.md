@@ -146,11 +146,11 @@ I'm a software developer passionate about designing and building applications wi
 ### 📕 Latest interesting Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [On this day in space! Dec. 27, 1984: Scientists discovery infamous Mars meteorite Allan Hills 84001 in Antarctica](https://www.space.com/space-exploration/on-this-day-in-space-december-27-2026)
+- [Our 6 favorite astrophotos of 2026, captured by you](https://www.space.com/stargazing/astrophotography/our-6-favorite-astrophotos-of-2026-captured-by-you)
+- [Watch 2 astronauts take a year-end spacewalk to repair vital ISS cooling system today](https://www.space.com/space-exploration/international-space-station/watch-2-astronauts-take-a-year-end-spacewalk-to-repair-vital-iss-cooling-system-today)
 - [On this day in space! Dec. 26, 1974: The Soviet Union launches the Salyut 4 space station into orbit](https://www.space.com/space-exploration/on-this-day-in-space-december-26-2026)
 - [January full moon 2027: When, where and how to see the Wolf Moon](https://www.space.com/stargazing/january-full-moon-2027-when-where-and-how-to-see-the-wolf-moon)
-- [Don&#39;t miss the moon, Jupiter and Mars complete a stunning celestial lineup tonight](https://www.space.com/stargazing/dont-miss-the-moon-jupiter-and-mars-complete-a-stunning-celestial-lineup-on-dec-26-27)
-- [Scientists make Dune sandworms a reality for underground and undersea exploration](https://www.space.com/technology/scientists-make-dune-sandworms-a-reality-for-underground-and-undersea-exploration)
-- [High-flying holiday portrait | Space photo of the day for Dec. 25, 2026](https://www.space.com/space-exploration/international-space-station/high-flying-holiday-portrait-space-photo-of-the-day-for-dec-25-2026)
 <!-- BLOG-POST-LIST:END -->
 
 ---
