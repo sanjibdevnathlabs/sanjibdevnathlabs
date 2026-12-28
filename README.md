@@ -146,11 +146,11 @@ I'm a software developer passionate about designing and building applications wi
 ### 📕 Latest interesting Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
-- [On this day in space! Dec. 27, 1984: Scientists discovery infamous Mars meteorite Allan Hills 84001 in Antarctica](https://www.space.com/space-exploration/on-this-day-in-space-december-27-2026)
-- [Our 6 favorite astrophotos of 2026, captured by you](https://www.space.com/stargazing/astrophotography/our-6-favorite-astrophotos-of-2026-captured-by-you)
-- [Astronauts remove and replace failed coolant pump module on ISS spacewalk](https://www.space.com/space-exploration/international-space-station/watch-2-astronauts-take-a-year-end-spacewalk-to-repair-vital-iss-cooling-system-today)
-- [On this day in space! Dec. 26, 1974: The Soviet Union launches the Salyut 4 space station into orbit](https://www.space.com/space-exploration/on-this-day-in-space-december-26-2026)
-- [January full moon 2027: When, where and how to see the Wolf Moon](https://www.space.com/stargazing/january-full-moon-2027-when-where-and-how-to-see-the-wolf-moon)
+- [&#39;Short stack&#39; of giant SLS rocket rolls out | Space photo of the day for Dec. 28, 2026](https://www.space.com/space-exploration/artemis/short-stack-of-giant-sls-rocket-rolls-out-space-photo-of-the-day-for-dec-28-2026)
+- [The 10 best sci-fi movies of 2026: From &#39;Dune&#39; to &#39;Project Hail Mary&#39;](https://www.space.com/entertainment/space-movies-shows/the-10-best-sci-fi-movies-of-2026-from-dune-to-project-hail-mary)
+- [AI agents helped researchers beat human competitors in top cosmology contest](https://www.space.com/technology/ai-agents-helped-researchers-beat-human-competitors-in-top-cosmology-contest)
+- [2026: The year of the James Webb Space Telescope&#39;s Little Red Dots](https://www.space.com/astronomy/james-webb-space-telescope/2026-the-year-of-the-james-webb-space-telescopes-little-red-dots)
+- [NASA is rolling out &#39;short stack&#39; Artemis III SLS rocket to launch pad today. Watch it live](https://www.space.com/space-exploration/artemis/nasa-is-rolling-out-short-stack-artemis-iii-sls-rocket-to-launch-pad-today-watch-it-live)
 <!-- BLOG-POST-LIST:END -->
 
 ---
