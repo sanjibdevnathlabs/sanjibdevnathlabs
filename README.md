@@ -134,11 +134,11 @@ I'm a software developer passionate about designing and building applications wi
 ### 📺 Latest Interesting YouTube Videos
 
 <!-- YOUTUBE:START -->
+- [Music to Code by? &lpar;Soundcheck Question 2026&rpar; - Computerphile](https://www.youtube.com/watch?v=3ENWTiXvEiI)
 - [how to actually land a job](https://www.youtube.com/shorts/Uq7dsKzw2zE)
+- [Lecture 1: Meet the Organizers](https://www.youtube.com/watch?v=ejmoMSWVkNY)
 - [hacking + Christmas](https://www.youtube.com/shorts/42oRA9ubKZs)
-- [Compare and Swap Operation - Computerphile](https://www.youtube.com/watch?v=EDdq_dva6Mo)
-- [The Microsoft &quot;Whoopsie&quot; - Computerphile](https://www.youtube.com/shorts/KnqFNr87ceo)
-- [Google can see your photos.....](https://www.youtube.com/shorts/mnYWmnK8_Q8)
+- [Anthropic&#39;s best model now comes with a very long naughty list...](https://www.youtube.com/watch?v=aPqG5OIbiJo)
 <!-- YOUTUBE:END -->
 
 ---
