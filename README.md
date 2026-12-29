@@ -150,7 +150,7 @@ I'm a software developer passionate about designing and building applications wi
 - [The 10 best sci-fi movies of 2026: From &#39;Dune&#39; to &#39;Project Hail Mary&#39;](https://www.space.com/entertainment/space-movies-shows/the-10-best-sci-fi-movies-of-2026-from-dune-to-project-hail-mary)
 - [AI agents helped researchers beat human competitors in top cosmology contest](https://www.space.com/technology/ai-agents-helped-researchers-beat-human-competitors-in-top-cosmology-contest)
 - [2026: The year of the James Webb Space Telescope&#39;s Little Red Dots](https://www.space.com/astronomy/james-webb-space-telescope/2026-the-year-of-the-james-webb-space-telescopes-little-red-dots)
-- [NASA is rolling out &#39;short stack&#39; Artemis III SLS rocket to launch pad today. Watch it live](https://www.space.com/space-exploration/artemis/nasa-is-rolling-out-short-stack-artemis-iii-sls-rocket-to-launch-pad-today-watch-it-live)
+- [NASA&#39;s Artemis III SLS &#39;short stack&#39; rocket arrives at launch pad for fueling test](https://www.space.com/space-exploration/artemis/nasa-is-rolling-out-short-stack-artemis-iii-sls-rocket-to-launch-pad-today-watch-it-live)
 <!-- BLOG-POST-LIST:END -->
 
 ---
