@@ -146,11 +146,11 @@ I'm a software developer passionate about designing and building applications wi
 ### 📕 Latest interesting Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [Birds of a different feather | Space photo of the day for Dec. 29, 2026](https://www.space.com/space-exploration/artemis/birds-of-a-different-feather-space-photo-of-the-day-for-dec-29-2026)
+- [The 10 best sci-fi TV shows of 2026: Star Trek, Fallout, For All Mankind &amp; more](https://www.space.com/entertainment/space-movies-shows/the-10-best-sci-fi-tv-shows-of-2026-star-trek-fallout-for-all-mankind-and-more)
+- [What has SpaceX become? How Elon Musk&#39;s company changed in a transformative 2026](https://www.space.com/space-exploration/launches-spacecraft/what-has-spacex-become-how-elon-musks-company-changed-in-a-transformative-2026)
 - [The top 10 astronomical discoveries of 2026](https://www.space.com/astronomy/the-top-10-astronomical-discoveries-of-2026)
-- [Watch live as 2 astronauts finish coolant pump fix on ISS  spacewalk today](https://www.space.com/space-exploration/international-space-station/watch-live-as-2-astronauts-finish-coolant-pump-fix-on-iss-spacewalk-today)
-- [&#39;Short stack&#39; of giant SLS rocket rolls out | Space photo of the day for Dec. 28, 2026](https://www.space.com/space-exploration/artemis/short-stack-of-giant-sls-rocket-rolls-out-space-photo-of-the-day-for-dec-28-2026)
-- [The 10 best sci-fi movies of 2026: From &#39;Dune&#39; to &#39;Project Hail Mary&#39;](https://www.space.com/entertainment/space-movies-shows/the-10-best-sci-fi-movies-of-2026-from-dune-to-project-hail-mary)
-- [AI agents helped researchers beat human competitors in top cosmology contest](https://www.space.com/technology/ai-agents-helped-researchers-beat-human-competitors-in-top-cosmology-contest)
+- [Astronauts successfully finish cooling system fix on 3rd of 3 ISS spacewalks](https://www.space.com/space-exploration/international-space-station/watch-live-as-2-astronauts-finish-coolant-pump-fix-on-iss-spacewalk-today)
 <!-- BLOG-POST-LIST:END -->
 
 ---
