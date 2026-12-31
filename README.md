@@ -146,11 +146,11 @@ I'm a software developer passionate about designing and building applications wi
 ### 📕 Latest interesting Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [NASA&#39;s OSIRIS-APEX probe used Earth as a stand-in to practice hunting for habitable planets](https://www.space.com/astronomy/earth/nasas-osiris-apex-probe-used-earth-as-a-stand-in-to-practice-hunting-for-habitable-planets)
+- [Party at the Artemis launch pad | Space photo of the day for Dec. 31, 2026](https://www.space.com/space-exploration/artemis/party-at-the-artemis-launch-pad-space-photo-of-the-day-for-dec-31-2026)
+- [On this day in space! Dec. 31, 2004: NASA&#39;s Cassini spacecraft flies by Saturn&#39;s walnut moon Iapetus](https://www.space.com/space-exploration/on-this-day-in-space-december-31-2026)
+- [15 must-see skywatching events in 2027, from supermoons to the &#39;eclipse of the century&#39;](https://www.space.com/stargazing/15-must-see-skywatching-events-in-2027-from-supermoons-to-the-eclipse-of-the-century)
 - [Travel through cosmic time with the best astronomy images of 2026](https://www.space.com/astronomy/travel-through-cosmic-time-with-the-best-astronomy-images-of-2026)
-- [On this day in space! Dec. 30, 1930: US Army balloonist snaps 1st photo of the curvature of the Earth](https://www.space.com/space-exploration/on-this-day-in-space-december-30-2026)
-- [Home of human spaceflight... from space  | Space photo of the day for Dec. 30, 2026](https://www.space.com/space-exploration/international-space-station/home-of-human-spaceflight-from-space-space-photo-of-the-day-for-dec-30-2026)
-- [Best spaceflight photos of 2026: 12 unforgettable moments from Artemis II to Mars and beyond](https://www.space.com/space-exploration/launches-spacecraft/best-spaceflight-photos-of-2026-12-unforgettable-moments-from-artemis-ii-to-mars-and-beyond)
-- [Netflix unwraps a brutal battle for Earth in ‘3 Body Problem’ season 2 trailer &lpar;video&rpar;](https://www.space.com/entertainment/space-movies-shows/netflix-unwraps-a-brutal-battle-for-earth-in-3-body-problem-season-2-trailer-video)
 <!-- BLOG-POST-LIST:END -->
 
 ---
