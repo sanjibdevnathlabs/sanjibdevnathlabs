@@ -146,11 +146,11 @@ I'm a software developer passionate about designing and building applications wi
 ### 📕 Latest interesting Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
-- [NASA&#39;s OSIRIS-APEX probe used Earth as a stand-in to practice hunting for habitable planets](https://www.space.com/astronomy/earth/nasas-osiris-apex-probe-used-earth-as-a-stand-in-to-practice-hunting-for-habitable-planets)
-- [Party at the Artemis launch pad | Space photo of the day for Dec. 31, 2026](https://www.space.com/space-exploration/artemis/party-at-the-artemis-launch-pad-space-photo-of-the-day-for-dec-31-2026)
-- [On this day in space! Dec. 31, 2004: NASA&#39;s Cassini spacecraft flies by Saturn&#39;s walnut moon Iapetus](https://www.space.com/space-exploration/on-this-day-in-space-december-31-2026)
-- [15 must-see skywatching events in 2027, from supermoons to the &#39;eclipse of the century&#39;](https://www.space.com/stargazing/15-must-see-skywatching-events-in-2027-from-supermoons-to-the-eclipse-of-the-century)
-- [Travel through cosmic time with the best astronomy images of 2026](https://www.space.com/astronomy/travel-through-cosmic-time-with-the-best-astronomy-images-of-2026)
+- [On this day in space! Jan. 1, 1801: Sicilian astronomer Giuseppe Piazzi discovers dwarf planet Ceres, the largest asteroid in the asteroid belt](https://www.space.com/space-exploration/on-this-day-in-space-january-1-2027)
+- [New Year&#39;s fireworks from space | Space photo of the day for Jan. 1, 2027](https://www.space.com/space-exploration/international-space-station/new-years-fireworks-from-space-space-photo-of-the-day-for-jan-1-2027)
+- [Venus, Mars and Jupiter put on a show this January — here&#39;s when to see them](https://www.space.com/stargazing/venus-mars-and-jupiter-put-on-a-show-this-january-heres-when-to-see-them)
+- [Artemis III, Starship, Blue Moon and more: 12 space missions to watch in 2027](https://www.space.com/space-exploration/missions/artemis-iii-starship-blue-moon-and-more-12-space-missions-to-watch-in-2027)
+- [Full Moon names for 2027 — When to see them and how they got their names](https://www.space.com/stargazing/full-moon-names-for-2027-when-to-see-them-and-how-they-got-their-names)
 <!-- BLOG-POST-LIST:END -->
 
 ---
